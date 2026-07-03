@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+
+<title>UNDERLINE — Libro de Reclamaciones</title>
+
+
+<!-- FAVICON UNDERLINE -->
+<!-- FAVICON UNDERLINE -->
+<link href="images/logotipo1.ico" rel="icon" type="image/x-icon"/>
+<link href="images/logotipo1.ico" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/logotipo1.png" rel="apple-touch-icon"/>
+
+
+
+
+  <link data-under="responsive-flex-grid" href="css/responsive-layout.css" rel="stylesheet"/>
+  <link data-under="page-css-external" href="css/libro-reclamaciones.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/underline-pro.css?v=sin-filtros-final">
+<link data-under="adaptive-nav-css" href="css/underline-responsive-nav.css" rel="stylesheet"/>
+</head>
+<body class="ul-has-adaptive-header">
+
+
+<header class="header-solid underline-adaptive-header" data-under-nav="adaptive">
+  <div class="ul-desktop-header">
+    <a class="ul-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <nav class="nav-left ul-desktop-nav" aria-label="Navegación principal">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Colecciones <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </div>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Nosotros <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </div>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+    <div class="nav-right ul-desktop-icons" aria-label="Acciones de tienda">
+      <a href="favoritos.html" aria-label="Favoritos"><i class="fa-regular fa-heart"></i></a>
+      <div class="currency-box ul-currency-box">
+  <button class="currency ul-currency-toggle" id="btnMoneda" type="button" aria-label="Cambiar moneda">
+    <img alt="PEN" id="flagActual" src="https://flagcdn.com/w40/pe.png"/>
+    <span id="monedaActual">PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="currency-menu ul-currency-menu" id="menuMoneda">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <button class="ul-icon-button" id="abrirBuscador" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a href="usuario.html" aria-label="Mi cuenta"><i class="fa-regular fa-user"></i></a>
+      <a class="ul-cart-link" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span id="contadorCarrito">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-header" aria-label="Cabecera móvil">
+    <button class="ul-mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <a class="ul-mobile-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <div class="ul-mobile-actions">
+      <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-panel" id="ulMobilePanel" aria-hidden="true">
+    <div class="ul-mobile-panel-top">
+      <button class="ul-mobile-close" type="button" aria-label="Cerrar menú"><span></span><span></span></button>
+      <a class="ul-mobile-brand panel-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+      <div class="ul-mobile-actions">
+        <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+        <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+      </div>
+    </div>
+
+    <nav class="ul-mobile-menu" aria-label="Menú móvil">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <details>
+        <summary>Colecciones <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </details>
+      <details>
+        <summary>Nosotros <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </details>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+
+    <a class="ul-mobile-login" href="usuario.html"><i class="fa-regular fa-user"></i><span>Iniciar sesión</span></a>
+  </div>
+</header>
+<div class="page-spacer"></div>
+<main class="claim-wrap">
+<h1 class="claim-title">LIBRO DE RECLAMACIONES</h1>
+<p class="claim-subtitle">HOJA DE RECLAMACIÓN VIRTUAL</p>
+<form class="claim-form" id="formReclamo">
+<section class="claim-section">
+<h2>1. Identificación del consumidor</h2>
+<div class="form-grid">
+<input class="full" placeholder="Nombre completo" required="" type="text"/>
+<input placeholder="DNI / RUC" required="" type="text"/>
+<input placeholder="Email" required="" type="email"/>
+<input class="full" placeholder="Teléfono de contacto (9 dígitos)" required="" type="tel"/>
+</div>
+</section>
+<section class="claim-section">
+<h2>2. Identificación del bien</h2>
+<div class="form-grid">
+<select required="">
+<option value="producto">PRODUCTO</option>
+<option value="servicio">SERVICIO</option>
+</select>
+<input min="0" placeholder="Monto (S/)" step="0.01" type="number"/>
+<textarea class="full" placeholder="¿Qué compró?" required=""></textarea>
+</div>
+</section>
+<section class="claim-section">
+<h2>3. Detalle de reclamación</h2>
+<div class="form-grid">
+<select class="full" required="">
+<option value="queja">QUEJA (Servicio)</option>
+<option value="reclamo">RECLAMO (Producto)</option>
+</select>
+<textarea class="full" placeholder="Detalle aquí..." required=""></textarea>
+<textarea class="full" placeholder="¿Qué solución espera?" required=""></textarea>
+</div>
+</section>
+<button class="claim-submit" type="submit">ENVIAR RECLAMACIÓN</button>
+<p class="claim-note">Al enviar este formulario, UNDERLINE recibirá tu solicitud para darle seguimiento.</p>
+</form>
+</main>
+<div class="underline-toast" id="toastReclamo">Reclamo enviado</div>
+<div id="overlayBuscador"></div>
+<div class="u-libro-reclamaciones-style-005" id="buscadorPanel">
+<div class="u-libro-reclamaciones-style-006">
+<input class="u-libro-reclamaciones-style-007" id="inputBusqueda" placeholder="Buscar producto..." type="text"/>
+<button class="u-libro-reclamaciones-style-008" id="cerrarBuscador">×</button>
+<i class="fa-solid fa-magnifying-glass u-libro-reclamaciones-style-009"></i>
+</div>
+<h4 class="u-libro-reclamaciones-style-010">CATEGORÍAS</h4>
+<div class="u-libro-reclamaciones-style-011" id="categoriaResultado">
+<strong>Busca una categoría</strong>
+</div>
+<h4 class="u-libro-reclamaciones-style-010">PRODUCTOS</h4>
+<div class="u-libro-reclamaciones-style-012" id="resultadosBusqueda"></div>
+</div>
+<!-- FOOTER -->
+<footer class="u-libro-reclamaciones-style-013">
+<div class="u-libro-reclamaciones-style-014">
+<div>
+<h3 class="u-libro-reclamaciones-style-015">UNDERLINE</h3>
+<a class="u-libro-reclamaciones-style-016" href="index.html#productos">Tienda Online</a>
+<a class="u-libro-reclamaciones-style-016" href="nosotros.html">Nosotros</a>
+<a class="u-libro-reclamaciones-style-016" href="#">Contacto</a>
+<a class="u-libro-reclamaciones-style-016" href="#">Condiciones de Envío</a>
+<a class="u-libro-reclamaciones-style-016" href="usuario.html">Mi Cuenta</a>
+<a class="u-libro-reclamaciones-style-016" href="#">Preguntas Frecuentes</a>
+<a class="u-libro-reclamaciones-style-017" href="libro-reclamaciones.html">
+<i class="fa-solid fa-book u-libro-reclamaciones-style-018"></i>
+        Libro de Reclamaciones
+      </a>
+</div>
+<div class="u-libro-reclamaciones-style-019">
+<h3 class="u-libro-reclamaciones-style-020">¿Quiénes somos?</h3>
+<p class="u-libro-reclamaciones-style-021">
+        Somos una marca peruana de streetwear premium. Diseñamos prendas exclusivas
+        con identidad urbana, producidas en edición limitada.
+      </p>
+<p class="u-libro-reclamaciones-style-022">
+<i class="fa-solid fa-location-dot"></i>
+        Miraflores, Lima, Perú
+      </p>
+<div class="u-libro-reclamaciones-style-023">
+<i class="fa-brands fa-cc-visa u-libro-reclamaciones-style-024"></i>
+<i class="fa-brands fa-cc-mastercard u-libro-reclamaciones-style-024"></i>
+<i class="fa-brands fa-cc-amex u-libro-reclamaciones-style-024"></i>
+<i class="fa-brands fa-cc-paypal u-libro-reclamaciones-style-025"></i>
+</div>
+</div>
+</div>
+<div class="u-libro-reclamaciones-style-026">
+<p class="u-libro-reclamaciones-style-027">© 2026 UNDERLINE</p>
+<div>
+<a class="u-libro-reclamaciones-style-028" href="https://www.facebook.com/share/1HvULdpUGs/" rel="noopener noreferrer" target="_blank"><a href="https://www.facebook.com/share/1HvULdpUGs/" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-facebook"></i></a></a>
+<a class="u-libro-reclamaciones-style-028" href="https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==" rel="noopener noreferrer" target="_blank"><a href="https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-instagram"></i></a></a>
+<a class="u-libro-reclamaciones-style-028" href="https://youtube.com/@underlinepe?si=-djLfai0JESEORL5" rel="noopener noreferrer" target="_blank"><a href="https://youtube.com/@underlinepe?si=-djLfai0JESEORL5" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-youtube"></i></a></a>
+<a class="u-libro-reclamaciones-style-028" href="https://www.tiktok.com/@underline.pe?_r=1&amp;_t=ZS-96dnWsqaedL" rel="noopener noreferrer" target="_blank"><a href="https://www.tiktok.com/@underline.pe?_r=1&amp;_t=ZS-96dnWsqaedL" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-tiktok"></i></a></a>
+</div>
+</div>
+</footer>
+<script>
+/* ================= FIX CLICK REDES POPUP ================= */
+(function(){
+  const redes = {
+    facebook: "https://www.facebook.com/share/1HvULdpUGs/",
+    instagram: "https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==",
+    youtube: "https://youtube.com/@underlinepe?si=-djLfai0JESEORL5",
+    tiktok: "https://www.tiktok.com/@underline.pe?_r=1&_t=ZS-96dnWsqaedL"
+  };
+
+  function detectarUrl(icono){
+    const cls = icono.className || "";
+    if(cls.includes("fa-facebook")) return redes.facebook;
+    if(cls.includes("fa-instagram")) return redes.instagram;
+    if(cls.includes("fa-youtube")) return redes.youtube;
+    if(cls.includes("fa-tiktok")) return redes.tiktok;
+    return null;
+  }
+
+  document.addEventListener("click", function(e){
+    const icono = e.target.closest("i.fa-brands");
+    if(!icono) return;
+
+    const url = detectarUrl(icono);
+    if(!url) return;
+
+    const dentroPopup = icono.closest("[class*='popup'], [id*='popup'], [class*='modal'], [id*='modal'], footer");
+    if(!dentroPopup) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    window.open(url, "_blank", "noopener,noreferrer");
+  }, true);
+})();
+</script>
+
+<script>
+/* ================= NOTIFICACIÓN LIBRO DE RECLAMACIONES ================= */
+(function(){
+  const formReclamo = document.getElementById("formReclamo");
+  const toastReclamo = document.getElementById("toastReclamo");
+
+  function mostrarToastReclamo(mensaje){
+    if(!toastReclamo) return;
+    toastReclamo.textContent = mensaje;
+    toastReclamo.classList.add("show");
+    setTimeout(() => toastReclamo.classList.remove("show"), 1800);
+  }
+
+  if(formReclamo){
+    formReclamo.addEventListener("submit", function(e){
+      e.preventDefault();
+      mostrarToastReclamo("Reclamo enviado");
+      formReclamo.reset();
+    });
+  }
+})();
+</script>
+
+  <script src="js/underline-pro.js?v=sin-filtros-final"></script>
+<script data-under="adaptive-nav-js" src="js/underline-responsive-nav.js"></script>
+</body>
+</html>

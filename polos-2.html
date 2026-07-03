@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Polos — UNDERLINE</title>
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- FAVICON UNDERLINE -->
+<link href="images/logotipo1.ico" rel="icon" type="image/x-icon"/>
+<link href="images/logotipo1.ico" rel="shortcut icon" type="image/x-icon"/>
+<link href="images/logotipo1.png" rel="apple-touch-icon"/>
+
+
+
+
+
+  <link data-under="responsive-flex-grid" href="css/responsive-layout.css" rel="stylesheet"/>
+  <link data-under="page-css-external" href="css/polos-2.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/underline-pro.css?v=sin-filtros-final">
+<link data-under="adaptive-nav-css" href="css/underline-responsive-nav.css" rel="stylesheet"/>
+</head>
+<body class="ul-has-adaptive-header">
+
+
+<header class="header-solid underline-adaptive-header" data-under-nav="adaptive">
+  <div class="ul-desktop-header">
+    <a class="ul-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <nav class="nav-left ul-desktop-nav" aria-label="Navegación principal">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Colecciones <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </div>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Nosotros <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </div>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+    <div class="nav-right ul-desktop-icons" aria-label="Acciones de tienda">
+      <a href="favoritos.html" aria-label="Favoritos"><i class="fa-regular fa-heart"></i></a>
+      <div class="currency-box ul-currency-box">
+  <button class="currency ul-currency-toggle" id="btnMoneda" type="button" aria-label="Cambiar moneda">
+    <img alt="PEN" id="flagActual" src="https://flagcdn.com/w40/pe.png"/>
+    <span id="monedaActual">PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="currency-menu ul-currency-menu" id="menuMoneda">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <button class="ul-icon-button" id="abrirBuscador" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a href="usuario.html" aria-label="Mi cuenta"><i class="fa-regular fa-user"></i></a>
+      <a class="ul-cart-link" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span id="contadorCarrito">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-header" aria-label="Cabecera móvil">
+    <button class="ul-mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <a class="ul-mobile-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <div class="ul-mobile-actions">
+      <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-panel" id="ulMobilePanel" aria-hidden="true">
+    <div class="ul-mobile-panel-top">
+      <button class="ul-mobile-close" type="button" aria-label="Cerrar menú"><span></span><span></span></button>
+      <a class="ul-mobile-brand panel-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+      <div class="ul-mobile-actions">
+        <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+        <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+      </div>
+    </div>
+
+    <nav class="ul-mobile-menu" aria-label="Menú móvil">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <details>
+        <summary>Colecciones <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </details>
+      <details>
+        <summary>Nosotros <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </details>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+
+    <a class="ul-mobile-login" href="usuario.html"><i class="fa-regular fa-user"></i><span>Iniciar sesión</span></a>
+  </div>
+</header>
+<section class="collection-page">
+<h1 class="collection-title">POLOS</h1>
+<div class="top-bar">
+<p id="contadorProductos">23 artículos</p>
+<div class="sort-wrap">
+<select id="ordenar">
+<option value="">Características</option>
+<option value="precio-desc">Mayor precio</option>
+<option value="precio-asc">Menor precio</option>
+<option value="az">A - Z</option>
+<option value="za">Z - A</option>
+</select>
+<i class="fa-solid fa-chevron-down"></i>
+</div>
+</div>
+<div class="grid" id="gridProductos">
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=utility-tee-25">
+<img alt="UTILITY TEE 25" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_07.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=utility-tee-25">
+<h3>UTILITY TEE 25</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=minimal-tee-26">
+<img alt="MINIMAL TEE 26" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_08.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=minimal-tee-26">
+<h3>MINIMAL TEE 26</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=signal-tee-27">
+<img alt="SIGNAL TEE 27" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_01_FRONT.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=signal-tee-27">
+<h3>SIGNAL TEE 27</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=cowboy-tee-28">
+<img alt="COWBOY TEE 28" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_01_FRONT_COWBOY_WHITE.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=cowboy-tee-28">
+<h3>COWBOY TEE 28</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=metal-tee-29">
+<img alt="METAL TEE 29" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_02_FRONT.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=metal-tee-29">
+<h3>METAL TEE 29</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=space-tee-30">
+<img alt="SPACE TEE 30" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_02_BACK_BLACK_FUTURISTIC.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=space-tee-30">
+<h3>SPACE TEE 30</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=void-tee-31">
+<img alt="VOID TEE 31" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_02_FRONT_BLACK_METAL.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=void-tee-31">
+<h3>VOID TEE 31</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=motor-tee-32">
+<img alt="MOTOR TEE 32" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_03_FRONT.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=motor-tee-32">
+<h3>MOTOR TEE 32</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=gothic-tee-33">
+<img alt="GOTHIC TEE 33" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_03_BACK_OLIVE_VINTAGE.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=gothic-tee-33">
+<h3>GOTHIC TEE 33</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=racing-tee-34">
+<img alt="RACING TEE 34" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_03_FRONT_OLIVE_STAR.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=racing-tee-34">
+<h3>RACING TEE 34</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=utility-tee-35">
+<img alt="UTILITY TEE 35" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_04_FRONT.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=utility-tee-35">
+<h3>UTILITY TEE 35</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=minimal-tee-36">
+<img alt="MINIMAL TEE 36" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_04_FRONT_BEIGE_MOTOR.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=minimal-tee-36">
+<h3>MINIMAL TEE 36</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=signal-tee-37">
+<img alt="SIGNAL TEE 37" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_05_FRONT.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=signal-tee-37">
+<h3>SIGNAL TEE 37</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=cowboy-tee-38">
+<img alt="COWBOY TEE 38" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_POLO_05_FRONT_GREY_GOTHIC.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=cowboy-tee-38">
+<h3>COWBOY TEE 38</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=metal-tee-39">
+<img alt="METAL TEE 39" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_01_BACK_BLACK_FUTURISTIC.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=metal-tee-39">
+<h3>METAL TEE 39</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=space-tee-40">
+<img alt="SPACE TEE 40" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_01_FRONT_BLACK_MINIMAL.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=space-tee-40">
+<h3>SPACE TEE 40</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=void-tee-41">
+<img alt="VOID TEE 41" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_02_BACK_RACING.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=void-tee-41">
+<h3>VOID TEE 41</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=motor-tee-42">
+<img alt="MOTOR TEE 42" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_02_FRONT_WASHED_MOTOR.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=motor-tee-42">
+<h3>MOTOR TEE 42</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=gothic-tee-43">
+<img alt="GOTHIC TEE 43" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_03_BACK_BEIGE_COWBOY.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=gothic-tee-43">
+<h3>GOTHIC TEE 43</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=racing-tee-44">
+<img alt="RACING TEE 44" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_03_FRONT_BEIGE_MINIMAL.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=racing-tee-44">
+<h3>RACING TEE 44</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=utility-tee-45">
+<img alt="UTILITY TEE 45" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_04_BACK_TECHNICAL.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=utility-tee-45">
+<h3>UTILITY TEE 45</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=minimal-tee-46">
+<img alt="MINIMAL TEE 46" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_04_FRONT_OLIVE_UTILITY.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=minimal-tee-46">
+<h3>MINIMAL TEE 46</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+<div class="card">
+<div class="product-img">
+<a href="producto.html?id=signal-tee-47">
+<img alt="SIGNAL TEE 47" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';" src="images/Underline/UNDERLINE_URBANO_05_FRONT_NAVY_SPACE.png"/>
+</a>
+<button class="btn-carrito">AGREGAR</button>
+</div>
+<a class="u-polos-2-style-004" href="producto.html?id=signal-tee-47">
+<h3>SIGNAL TEE 47</h3>
+<p class="precio" data-base="99.9" data-pen="99.9">S/. 99.90</p>
+</a>
+</div>
+</div>
+<div class="paginacion-catalogo"><a class="pagina-prev" href="polos.html"><i class="fa-solid fa-chevron-left"></i></a><a href="polos.html">1</a><a class="pagina-activa" href="polos-2.html">2</a></div>
+</section>
+<!-- PAGINACIÓN VISIBLE -->
+<!-- BUSCADOR DESPLEGABLE -->
+<div id="buscadorPanel">
+<div class="u-polos-2-style-005">
+<input class="u-polos-2-style-006" id="inputBusqueda" placeholder="Buscar producto..." type="text"/>
+<button class="u-polos-2-style-007" id="cerrarBuscador">×</button>
+<i class="fa-solid fa-magnifying-glass u-polos-2-style-008"></i>
+</div>
+<h4 class="u-polos-2-style-009">CATEGORÍAS</h4>
+<div class="u-polos-2-style-010" id="categoriaResultado">
+<strong>Busca una categoría</strong>
+</div>
+<h4 class="u-polos-2-style-009">PRODUCTOS</h4>
+<div class="u-polos-2-style-011" id="resultadosBusqueda"></div>
+</div>
+<script>
+/* ================= DROPDOWN HOVER COMO INDEX ================= */
+/* El menú se abre al pasar el mouse por CSS.
+   Este JS solo evita que el botón principal navegue. */
+document.querySelectorAll(".menu-dropdown > a").forEach(enlace => {
+  enlace.addEventListener("click", function(e) {
+    e.preventDefault();
+  });
+});
+
+/* ================= MONEDA ================= */
+const btnMoneda = document.getElementById("btnMoneda");
+const menuMoneda = document.getElementById("menuMoneda");
+
+btnMoneda.addEventListener("click", () => {
+  menuMoneda.classList.toggle("active");
+});
+
+document.querySelectorAll(".currency-menu a").forEach(opcion => {
+  opcion.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const moneda = this.dataset.country;
+    const rate = parseFloat(this.dataset.rate);
+    const symbol = this.dataset.symbol;
+    const bandera = this.querySelector("img").src;
+
+    btnMoneda.innerHTML = `
+      <img src="${bandera}">
+      ${moneda}
+      <i class="fa-solid fa-chevron-down"></i>
+    `;
+
+    document.querySelectorAll(".precio").forEach(precio => {
+      const base = parseFloat(precio.dataset.base);
+      const convertido = base * rate;
+
+      precio.textContent = `${symbol} ${convertido.toFixed(2)}`;
+    });
+
+    menuMoneda.classList.remove("active");
+  });
+});
+
+/* ================= CONTADOR + ORDENAR ================= */
+const productos = document.querySelectorAll(".card");
+const contador = document.getElementById("contadorProductos");
+const ordenar = document.getElementById("ordenar");
+const grid = document.getElementById("gridProductos");
+
+contador.textContent = "23 artículos";
+
+ordenar.addEventListener("change", () => {
+  let items = Array.from(document.querySelectorAll(".card"));
+
+  if (ordenar.value === "precio-desc") {
+    items.sort((a, b) =>
+      parseFloat(b.querySelector(".precio").dataset.base) -
+      parseFloat(a.querySelector(".precio").dataset.base)
+    );
+  }
+
+  if (ordenar.value === "precio-asc") {
+    items.sort((a, b) =>
+      parseFloat(a.querySelector(".precio").dataset.base) -
+      parseFloat(b.querySelector(".precio").dataset.base)
+    );
+  }
+
+  if (ordenar.value === "az") {
+    items.sort((a, b) =>
+      a.querySelector("h3").textContent.localeCompare(
+        b.querySelector("h3").textContent
+      )
+    );
+  }
+
+  if (ordenar.value === "za") {
+    items.sort((a, b) =>
+      b.querySelector("h3").textContent.localeCompare(
+        a.querySelector("h3").textContent
+      )
+    );
+  }
+
+  items.forEach(item => grid.appendChild(item));
+});
+
+/* ================= CARRITO ================= */
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+const botones = document.querySelectorAll(".btn-carrito");
+const contadorCarrito = document.getElementById("contadorCarrito");
+
+function actualizarContadorCarrito() {
+  contadorCarrito.textContent = carrito.reduce((suma, item) => suma + (item.cantidad || 1), 0);
+}
+
+actualizarContadorCarrito();
+
+botones.forEach(boton => {
+  boton.addEventListener("click", () => {
+    const card = boton.closest(".card");
+
+    const producto = {
+      nombre: card.querySelector("h3").textContent,
+      precio: parseFloat(card.querySelector(".precio").dataset.base),
+      imagen: card.querySelector("img").src,
+      cantidad: 1
+    };
+
+    const existe = carrito.find(item => item.nombre === producto.nombre);
+
+    if (existe) {
+      existe.cantidad++;
+    } else {
+      carrito.push(producto);
+    }
+
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+    actualizarContadorCarrito();
+
+    boton.textContent = "AGREGADO";
+
+    setTimeout(() => {
+      boton.textContent = "AGREGAR";
+    }, 1200);
+  });
+});
+
+/* ================= BUSCADOR ================= */
+const abrirBuscador = document.getElementById("abrirBuscador");
+const buscadorPanel = document.getElementById("buscadorPanel");
+const cerrarBuscador = document.getElementById("cerrarBuscador");
+const inputBusqueda = document.getElementById("inputBusqueda");
+const resultadosBusqueda = document.getElementById("resultadosBusqueda");
+const categoriaResultado = document.getElementById("categoriaResultado");
+
+const productosBusqueda = Array.from(document.querySelectorAll(".card")).map(card => {
+  return {
+    nombre: card.querySelector("h3").textContent,
+    precio: card.querySelector(".precio").textContent,
+    imagen: card.querySelector("img").src,
+    categoria: "POLOS"
+  };
+});
+
+abrirBuscador.addEventListener("click", () => {
+  buscadorPanel.style.right = "0";
+  inputBusqueda.focus();
+});
+
+cerrarBuscador.addEventListener("click", () => {
+  buscadorPanel.style.right = window.innerWidth <= 800 ? "-100%" : "-520px";
+});
+
+inputBusqueda.addEventListener("input", () => {
+  const texto = inputBusqueda.value.toLowerCase().trim();
+  resultadosBusqueda.innerHTML = "";
+
+  if (texto === "") {
+    categoriaResultado.innerHTML = "<strong>Busca una categoría</strong>";
+    return;
+  }
+
+  const filtrados = productosBusqueda.filter(p =>
+    p.nombre.toLowerCase().includes(texto) ||
+    p.categoria.toLowerCase().includes(texto)
+  );
+
+  categoriaResultado.innerHTML = filtrados.length
+    ? "<strong>POLOS</strong>"
+    : "<strong>No hay categorías</strong>";
+
+  if (filtrados.length === 0) {
+    resultadosBusqueda.innerHTML = `
+      <p style="padding:20px 0; color:#777;">No se encontraron productos.</p>
+    `;
+    return;
+  }
+
+  filtrados.forEach(p => {
+    resultadosBusqueda.innerHTML += `
+      <div style="
+        display:grid;
+        grid-template-columns:60px 1fr auto;
+        align-items:center;
+        gap:16px;
+        padding:13px 0;
+        border-bottom:1px solid #eee;
+        color:#222;
+      ">
+        <img src="${p.imagen}" style="
+          width:55px;
+          height:65px;
+          object-fit:cover;
+          border:1px solid #ddd;
+        ">
+        <span style="font-size:15px;">${p.nombre}</span>
+        <span style="font-size:14px;">${p.precio}</span>
+      </div>
+    `;
+  });
+});
+</script>
+<script>
+/* ================= BUSCADOR GLOBAL TODAS LAS PÁGINAS ================= */
+window.UNDERLINE_PRODUCTOS_GLOBAL = [{"id": "baggy-denim-01", "nombre": "BAGGY DENIM 01", "precio": 169.9, "imagen": "images/Underline/Baggy Arena - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=baggy-denim-01"}, {"id": "wide-pants-02", "nombre": "WIDE PANTS 02", "precio": 169.9, "imagen": "images/Underline/Baggy AZUL 1 - FRONTAL.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=wide-pants-02"}, {"id": "cargo-baggy-03", "nombre": "CARGO BAGGY 03", "precio": 169.9, "imagen": "images/Underline/Baggy Azul Oscuro - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=cargo-baggy-03"}, {"id": "washed-denim-04", "nombre": "WASHED DENIM 04", "precio": 169.9, "imagen": "images/Underline/Baggy Denim Negro - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=washed-denim-04"}, {"id": "void-baggy-05", "nombre": "VOID BAGGY 05", "precio": 169.9, "imagen": "images/Underline/Baggy Hielo - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=void-baggy-05"}, {"id": "baggy-denim-06", "nombre": "BAGGY DENIM 06", "precio": 169.9, "imagen": "images/Underline/Baggy Negro - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=baggy-denim-06"}, {"id": "wide-pants-07", "nombre": "WIDE PANTS 07", "precio": 169.9, "imagen": "images/Underline/Baggy NEGRO 2 - FRONTAL.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=wide-pants-07"}, {"id": "cargo-baggy-08", "nombre": "CARGO BAGGY 08", "precio": 169.9, "imagen": "images/Underline/Baggy White - Frontal.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=cargo-baggy-08"}, {"id": "void-tee-01", "nombre": "VOID TEE 01", "precio": 99.9, "imagen": "images/Underline/Basico Arena Polo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=void-tee-01"}, {"id": "motor-tee-02", "nombre": "MOTOR TEE 02", "precio": 99.9, "imagen": "images/Underline/Basico Azul Polo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=motor-tee-02"}, {"id": "gothic-tee-03", "nombre": "GOTHIC TEE 03", "precio": 99.9, "imagen": "images/Underline/Basico Negro Polo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=gothic-tee-03"}, {"id": "racing-tee-04", "nombre": "RACING TEE 04", "precio": 99.9, "imagen": "images/Underline/Basico Plomo Polo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=racing-tee-04"}, {"id": "utility-tee-05", "nombre": "UTILITY TEE 05", "precio": 99.9, "imagen": "images/Underline/Basico White Polo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=utility-tee-05"}, {"id": "utility-shirt-01", "nombre": "UTILITY SHIRT 01", "precio": 129.9, "imagen": "images/Underline/Camisa 1 - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=utility-shirt-01"}, {"id": "clean-shirt-02", "nombre": "CLEAN SHIRT 02", "precio": 129.9, "imagen": "images/Underline/Camisa 2 - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=clean-shirt-02"}, {"id": "rugby-shirt-03", "nombre": "RUGBY SHIRT 03", "precio": 129.9, "imagen": "images/Underline/Camisa 3 - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=rugby-shirt-03"}, {"id": "street-shirt-04", "nombre": "STREET SHIRT 04", "precio": 129.9, "imagen": "images/Underline/Camisa Arena - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=street-shirt-04"}, {"id": "collar-shirt-05", "nombre": "COLLAR SHIRT 05", "precio": 129.9, "imagen": "images/Underline/Camisa Azul - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=collar-shirt-05"}, {"id": "utility-shirt-06", "nombre": "UTILITY SHIRT 06", "precio": 129.9, "imagen": "images/Underline/Camisa Blanca - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=utility-shirt-06"}, {"id": "clean-shirt-07", "nombre": "CLEAN SHIRT 07", "precio": 129.9, "imagen": "images/Underline/Camisa Negra - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=clean-shirt-07"}, {"id": "rugby-shirt-08", "nombre": "RUGBY SHIRT 08", "precio": 129.9, "imagen": "images/Underline/Camisa U 1 Negra - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=rugby-shirt-08"}, {"id": "street-shirt-09", "nombre": "STREET SHIRT 09", "precio": 129.9, "imagen": "images/Underline/Camisa U 2 Negra - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=street-shirt-09"}, {"id": "collar-shirt-10", "nombre": "COLLAR SHIRT 10", "precio": 129.9, "imagen": "images/Underline/Camisa Verde - Frontal.png", "categoria": "CAMISAS", "categoriaLink": "camisas.html", "link": "producto.html?id=collar-shirt-10"}, {"id": "minimal-tee-06", "nombre": "MINIMAL TEE 06", "precio": 99.9, "imagen": "images/Underline/camiseta_alternativa_con_detalles_desgastados.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=minimal-tee-06"}, {"id": "signal-tee-07", "nombre": "SIGNAL TEE 07", "precio": 99.9, "imagen": "images/Underline/camiseta_de_capas_con_detalles_bordados.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=signal-tee-07"}, {"id": "cowboy-tee-08", "nombre": "COWBOY TEE 08", "precio": 99.9, "imagen": "images/Underline/camiseta_de_estilo_gótico_con_estampado.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=cowboy-tee-08"}, {"id": "metal-tee-09", "nombre": "METAL TEE 09", "precio": 99.9, "imagen": "images/Underline/camiseta_de_estilo_industrial_con_gráfico.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=metal-tee-09"}, {"id": "space-tee-10", "nombre": "SPACE TEE 10", "precio": 99.9, "imagen": "images/Underline/camiseta_de_estilo_punk_con_gráfico.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=space-tee-10"}, {"id": "void-tee-11", "nombre": "VOID TEE 11", "precio": 99.9, "imagen": "images/Underline/camiseta_de_streetwear_con_gráfico_underline.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=void-tee-11"}, {"id": "motor-tee-12", "nombre": "MOTOR TEE 12", "precio": 99.9, "imagen": "images/Underline/camiseta_futurista_con_gráfico_metálico.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=motor-tee-12"}, {"id": "gothic-tee-13", "nombre": "GOTHIC TEE 13", "precio": 99.9, "imagen": "images/Underline/camiseta_roja_y_blanca_minimalista.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=gothic-tee-13"}, {"id": "track-jacket-01", "nombre": "TRACK JACKET 01", "precio": 219.9, "imagen": "images/Underline/Casaca Blanca - Frontal.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=track-jacket-01"}, {"id": "varsity-jacket-02", "nombre": "VARSITY JACKET 02", "precio": 219.9, "imagen": "images/Underline/Casaca Marron - Frontal.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=varsity-jacket-02"}, {"id": "shell-jacket-03", "nombre": "SHELL JACKET 03", "precio": 219.9, "imagen": "images/Underline/Casaca Plomo - Frontal.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=shell-jacket-03"}, {"id": "vintage-jacket-04", "nombre": "VINTAGE JACKET 04", "precio": 219.9, "imagen": "images/Underline/Casaca verde - Frontal.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=vintage-jacket-04"}, {"id": "void-hoodie-01", "nombre": "VOID HOODIE 01", "precio": 159.9, "imagen": "images/Underline/Hoddie Basica Arena - Frontal.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=void-hoodie-01"}, {"id": "basic-hoodie-02", "nombre": "BASIC HOODIE 02", "precio": 159.9, "imagen": "images/Underline/Hoddie Basica Negra - Frontal.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=basic-hoodie-02"}, {"id": "signal-hoodie-03", "nombre": "SIGNAL HOODIE 03", "precio": 159.9, "imagen": "images/Underline/Hoddie Basica Plomo - Frontal.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=signal-hoodie-03"}, {"id": "washed-hoodie-04", "nombre": "WASHED HOODIE 04", "precio": 159.9, "imagen": "images/Underline/Hoddie Basica White - Frontal.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=washed-hoodie-04"}, {"id": "engine-hoodie-05", "nombre": "ENGINE HOODIE 05", "precio": 159.9, "imagen": "images/Underline/Hoddie Negra 1.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=engine-hoodie-05"}, {"id": "core-short-01", "nombre": "CORE SHORT 01", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_anchos_de_estilo_casual.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=core-short-01"}, {"id": "washed-short-02", "nombre": "WASHED SHORT 02", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_beige_de_athleisure.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=washed-short-02"}, {"id": "fleece-short-03", "nombre": "FLEECE SHORT 03", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_de_algodón_marrón.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=fleece-short-03"}, {"id": "utility-short-04", "nombre": "UTILITY SHORT 04", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_de_felpa_con_bolsillo.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=utility-short-04"}, {"id": "street-short-05", "nombre": "STREET SHORT 05", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_de_felpa_verde_oliva.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=street-short-05"}, {"id": "core-short-06", "nombre": "CORE SHORT 06", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_de_tonalidad_azulverde.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=core-short-06"}, {"id": "washed-short-07", "nombre": "WASHED SHORT 07", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_deportivos_beige_en_plano.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=washed-short-07"}, {"id": "fleece-short-08", "nombre": "FLEECE SHORT 08", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_gris_claros_de_atrás.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=fleece-short-08"}, {"id": "utility-short-09", "nombre": "UTILITY SHORT 09", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_grises_con_estampado.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=utility-short-09"}, {"id": "street-short-10", "nombre": "STREET SHORT 10", "precio": 89.9, "imagen": "images/Underline/pantalones_cortos_verdes_con_detalles.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=street-short-10"}, {"id": "racing-tee-14", "nombre": "RACING TEE 14", "precio": 99.9, "imagen": "images/Underline/Polo Largo Negro - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=racing-tee-14"}, {"id": "utility-tee-15", "nombre": "UTILITY TEE 15", "precio": 99.9, "imagen": "images/Underline/Polo Largo Plomo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=utility-tee-15"}, {"id": "minimal-tee-16", "nombre": "MINIMAL TEE 16", "precio": 99.9, "imagen": "images/Underline/Polo Largo U - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=minimal-tee-16"}, {"id": "signal-tee-17", "nombre": "SIGNAL TEE 17", "precio": 99.9, "imagen": "images/Underline/Polo Negro - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=signal-tee-17"}, {"id": "cowboy-tee-18", "nombre": "COWBOY TEE 18", "precio": 99.9, "imagen": "images/Underline/Polo Plomo - Frontal.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=cowboy-tee-18"}, {"id": "core-short-11", "nombre": "CORE SHORT 11", "precio": 89.9, "imagen": "images/Underline/Shorts 1 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=core-short-11"}, {"id": "washed-short-12", "nombre": "WASHED SHORT 12", "precio": 89.9, "imagen": "images/Underline/Shorts 3 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=washed-short-12"}, {"id": "fleece-short-13", "nombre": "FLEECE SHORT 13", "precio": 89.9, "imagen": "images/Underline/Shorts 4 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=fleece-short-13"}, {"id": "utility-short-14", "nombre": "UTILITY SHORT 14", "precio": 89.9, "imagen": "images/Underline/Shorts 5 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=utility-short-14"}, {"id": "street-short-15", "nombre": "STREET SHORT 15", "precio": 89.9, "imagen": "images/Underline/Shorts 6 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=street-short-15"}, {"id": "core-short-16", "nombre": "CORE SHORT 16", "precio": 89.9, "imagen": "images/Underline/Shorts 7 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=core-short-16"}, {"id": "washed-short-17", "nombre": "WASHED SHORT 17", "precio": 89.9, "imagen": "images/Underline/Shorts 8 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=washed-short-17"}, {"id": "fleece-short-18", "nombre": "FLEECE SHORT 18", "precio": 89.9, "imagen": "images/Underline/Shorts 9 - Frontal.png", "categoria": "SHORTS", "categoriaLink": "shorts.html", "link": "producto.html?id=fleece-short-18"}, {"id": "track-jacket-05", "nombre": "TRACK JACKET 05", "precio": 219.9, "imagen": "images/Underline/sudadera_con_diseño_western_vintage.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=track-jacket-05"}, {"id": "washed-denim-09", "nombre": "WASHED DENIM 09", "precio": 169.9, "imagen": "images/Underline/UNDERLINE 25.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=washed-denim-09"}, {"id": "void-baggy-10", "nombre": "VOID BAGGY 10", "precio": 169.9, "imagen": "images/Underline/UNDERLINE 26.png", "categoria": "PANTS", "categoriaLink": "pants.html", "link": "producto.html?id=void-baggy-10"}, {"id": "void-hoodie-06", "nombre": "VOID HOODIE 06", "precio": 159.9, "imagen": "images/Underline/UNDERLINE 27.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=void-hoodie-06"}, {"id": "metal-tee-19", "nombre": "METAL TEE 19", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_01.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=metal-tee-19"}, {"id": "space-tee-20", "nombre": "SPACE TEE 20", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_02.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=space-tee-20"}, {"id": "void-tee-21", "nombre": "VOID TEE 21", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_03.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=void-tee-21"}, {"id": "motor-tee-22", "nombre": "MOTOR TEE 22", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_04.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=motor-tee-22"}, {"id": "gothic-tee-23", "nombre": "GOTHIC TEE 23", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_05.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=gothic-tee-23"}, {"id": "racing-tee-24", "nombre": "RACING TEE 24", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_06.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=racing-tee-24"}, {"id": "beanie-01", "nombre": "BEANIE 01", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_06_SINGLE.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=beanie-01"}, {"id": "utility-tee-25", "nombre": "UTILITY TEE 25", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_07.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=utility-tee-25"}, {"id": "socks-02", "nombre": "SOCKS 02", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_07_SINGLE.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=socks-02"}, {"id": "minimal-tee-26", "nombre": "MINIMAL TEE 26", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_08.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=minimal-tee-26"}, {"id": "cap-03", "nombre": "CAP 03", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_08_SINGLE.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=cap-03"}, {"id": "street-accessory-04", "nombre": "STREET ACCESSORY 04", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_09_FRONT.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=street-accessory-04"}, {"id": "beanie-05", "nombre": "BEANIE 05", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_10.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=beanie-05"}, {"id": "socks-06", "nombre": "SOCKS 06", "precio": 59.9, "imagen": "images/Underline/UNDERLINE_10_SINGLE.png", "categoria": "ACCESORIOS", "categoriaLink": "accesorios.html", "link": "producto.html?id=socks-06"}, {"id": "varsity-jacket-06", "nombre": "VARSITY JACKET 06", "precio": 219.9, "imagen": "images/Underline/UNDERLINE_11_FRONT.png", "categoria": "CASACAS", "categoriaLink": "casacas.html", "link": "producto.html?id=varsity-jacket-06"}, {"id": "basic-hoodie-07", "nombre": "BASIC HOODIE 07", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_12_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=basic-hoodie-07"}, {"id": "signal-hoodie-08", "nombre": "SIGNAL HOODIE 08", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_13_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=signal-hoodie-08"}, {"id": "washed-hoodie-09", "nombre": "WASHED HOODIE 09", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_14_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=washed-hoodie-09"}, {"id": "engine-hoodie-10", "nombre": "ENGINE HOODIE 10", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_15_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=engine-hoodie-10"}, {"id": "void-hoodie-11", "nombre": "VOID HOODIE 11", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_16_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=void-hoodie-11"}, {"id": "basic-hoodie-12", "nombre": "BASIC HOODIE 12", "precio": 159.9, "imagen": "images/Underline/UNDERLINE_18_FRONT.png", "categoria": "HOODIES", "categoriaLink": "hoodies.html", "link": "producto.html?id=basic-hoodie-12"}, {"id": "signal-tee-27", "nombre": "SIGNAL TEE 27", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_01_FRONT.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=signal-tee-27"}, {"id": "cowboy-tee-28", "nombre": "COWBOY TEE 28", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_01_FRONT_COWBOY_WHITE.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=cowboy-tee-28"}, {"id": "metal-tee-29", "nombre": "METAL TEE 29", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_02_FRONT.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=metal-tee-29"}, {"id": "space-tee-30", "nombre": "SPACE TEE 30", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_02_BACK_BLACK_FUTURISTIC.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=space-tee-30"}, {"id": "void-tee-31", "nombre": "VOID TEE 31", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_02_FRONT_BLACK_METAL.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=void-tee-31"}, {"id": "motor-tee-32", "nombre": "MOTOR TEE 32", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_03_FRONT.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=motor-tee-32"}, {"id": "gothic-tee-33", "nombre": "GOTHIC TEE 33", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_03_BACK_OLIVE_VINTAGE.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=gothic-tee-33"}, {"id": "racing-tee-34", "nombre": "RACING TEE 34", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_03_FRONT_OLIVE_STAR.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=racing-tee-34"}, {"id": "utility-tee-35", "nombre": "UTILITY TEE 35", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_04_FRONT.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=utility-tee-35"}, {"id": "minimal-tee-36", "nombre": "MINIMAL TEE 36", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_04_FRONT_BEIGE_MOTOR.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=minimal-tee-36"}, {"id": "signal-tee-37", "nombre": "SIGNAL TEE 37", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_05_FRONT.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=signal-tee-37"}, {"id": "cowboy-tee-38", "nombre": "COWBOY TEE 38", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_POLO_05_FRONT_GREY_GOTHIC.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=cowboy-tee-38"}, {"id": "metal-tee-39", "nombre": "METAL TEE 39", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_01_BACK_BLACK_FUTURISTIC.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=metal-tee-39"}, {"id": "space-tee-40", "nombre": "SPACE TEE 40", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_01_FRONT_BLACK_MINIMAL.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=space-tee-40"}, {"id": "void-tee-41", "nombre": "VOID TEE 41", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_02_BACK_RACING.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=void-tee-41"}, {"id": "motor-tee-42", "nombre": "MOTOR TEE 42", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_02_FRONT_WASHED_MOTOR.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=motor-tee-42"}, {"id": "gothic-tee-43", "nombre": "GOTHIC TEE 43", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_03_BACK_BEIGE_COWBOY.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=gothic-tee-43"}, {"id": "racing-tee-44", "nombre": "RACING TEE 44", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_03_FRONT_BEIGE_MINIMAL.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=racing-tee-44"}, {"id": "utility-tee-45", "nombre": "UTILITY TEE 45", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_04_BACK_TECHNICAL.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=utility-tee-45"}, {"id": "minimal-tee-46", "nombre": "MINIMAL TEE 46", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_04_FRONT_OLIVE_UTILITY.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=minimal-tee-46"}, {"id": "signal-tee-47", "nombre": "SIGNAL TEE 47", "precio": 99.9, "imagen": "images/Underline/UNDERLINE_URBANO_05_FRONT_NAVY_SPACE.png", "categoria": "POLOS", "categoriaLink": "polos.html", "link": "producto.html?id=signal-tee-47"}];
+
+(function() {
+  function qs(id) { return document.getElementById(id); }
+
+  const categoriasGlobales = [
+    { nombre: "POLOS", link: "polos.html" },
+    { nombre: "PANTS", link: "pants.html" },
+    { nombre: "CAMISAS", link: "camisas.html" },
+    { nombre: "SHORTS", link: "shorts.html" },
+    { nombre: "CASACAS", link: "casacas.html" },
+    { nombre: "HOODIES", link: "hoodies.html" },
+    { nombre: "ACCESORIOS", link: "accesorios.html" },
+    { nombre: "MOST WANTED", link: "most-wanted.html" },
+    { nombre: "ROSE VOID", link: "rose-void.html" },
+    { nombre: "FRAMELESS II", link: "frameless-ii.html" },
+    { nombre: "FRAMELESS", link: "frameless.html" },
+    { nombre: "CORE SYSTEM", link: "core-system.html" },
+    { nombre: "MIDNIGHT SIGNAL", link: "midnight-signal.html" },
+    { nombre: "UNDERLINE ESSENTIALS", link: "underline-essentials.html" },
+    { nombre: "TODOS LOS PRODUCTOS", link: "todos-los-productos.html" }
+  ];
+
+  function cerrarPanelBusquedaGlobal() {
+    const panel = qs("buscadorPanel");
+    const overlay = qs("overlayBuscador");
+    if (panel) panel.classList.remove("abierto");
+    if (overlay) overlay.classList.remove("abierto");
+    document.body.classList.remove("buscador-abierto");
+  }
+
+  function abrirPanelBusquedaGlobal() {
+    const panel = qs("buscadorPanel");
+    const overlay = qs("overlayBuscador");
+    const input = qs("inputBusqueda");
+    if (panel) panel.classList.add("abierto");
+    if (overlay) overlay.classList.add("abierto");
+    document.body.classList.add("buscador-abierto");
+    setTimeout(() => input && input.focus(), 200);
+  }
+
+  function renderBusquedaGlobal(texto) {
+    const resultados = qs("resultadosBusqueda");
+    const categoria = qs("categoriaResultado");
+    if (!resultados || !categoria) return;
+
+    const q = (texto || "").toLowerCase().trim();
+    resultados.innerHTML = "";
+
+    if (!q) {
+      categoria.innerHTML = "<strong>Busca una categoría</strong>";
+      return;
+    }
+
+    const cats = categoriasGlobales.filter(c => c.nombre.toLowerCase().includes(q));
+    const productos = window.UNDERLINE_PRODUCTOS_GLOBAL.filter(p =>
+      p.nombre.toLowerCase().includes(q) ||
+      p.categoria.toLowerCase().includes(q)
+    );
+
+    categoria.innerHTML = cats.length
+      ? cats.map(c => `<a class="categoria-link-global" href="${c.link}">${c.nombre}</a>`).join("")
+      : "<strong>No hay categorías</strong>";
+
+    if (!productos.length) {
+      resultados.innerHTML = `<p style="padding:20px 0; color:#777;">No se encontraron productos.</p>`;
+      return;
+    }
+
+    resultados.innerHTML = productos.slice(0, 24).map(p => `
+      <a class="busqueda-item-global" href="${p.link}">
+        <img src="${p.imagen}" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';">
+        <strong>${p.nombre}</strong>
+        <span>S/. ${Number(p.precio).toFixed(2)}</span>
+      </a>
+    `).join("");
+  }
+
+  function iniciarBuscadorGlobal() {
+    const panel = qs("buscadorPanel");
+    const overlay = qs("overlayBuscador");
+    const abrir = qs("abrirBuscador");
+    const cerrar = qs("cerrarBuscador");
+    let input = qs("inputBusqueda");
+
+    cerrarPanelBusquedaGlobal();
+
+    if (input) {
+      const nuevoInput = input.cloneNode(true);
+      input.parentNode.replaceChild(nuevoInput, input);
+      input = nuevoInput;
+      input.addEventListener("input", () => renderBusquedaGlobal(input.value));
+    }
+
+    if (abrir) {
+      abrir.onclick = function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        abrirPanelBusquedaGlobal();
+      };
+    }
+
+    if (cerrar) cerrar.onclick = cerrarPanelBusquedaGlobal;
+    if (overlay) overlay.onclick = cerrarPanelBusquedaGlobal;
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") cerrarPanelBusquedaGlobal();
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", iniciarBuscadorGlobal);
+  } else {
+    iniciarBuscadorGlobal();
+  }
+
+  window.addEventListener("load", cerrarPanelBusquedaGlobal);
+})();
+</script>
+<!-- FOOTER -->
+<footer class="u-polos-2-style-012">
+<div class="u-polos-2-style-013">
+<div>
+<h3 class="u-polos-2-style-014">UNDERLINE</h3>
+<a class="u-polos-2-style-015" href="index.html#productos">Tienda Online</a>
+<a class="u-polos-2-style-015" href="nosotros.html">Nosotros</a>
+<a class="u-polos-2-style-015" href="#">Contacto</a>
+<a class="u-polos-2-style-015" href="#">Condiciones de Envío</a>
+<a class="u-polos-2-style-015" href="usuario.html">Mi Cuenta</a>
+<a class="u-polos-2-style-015" href="#">Preguntas Frecuentes</a>
+<a class="u-polos-2-style-016" href="libro-reclamaciones.html">
+<i class="fa-solid fa-book u-polos-2-style-017"></i>
+        Libro de Reclamaciones
+      </a>
+</div>
+<div class="u-polos-2-style-018">
+<h3 class="u-polos-2-style-019">¿Quiénes somos?</h3>
+<p class="u-polos-2-style-020">
+        Somos una marca peruana de streetwear premium. Diseñamos prendas exclusivas
+        con identidad urbana, producidas en edición limitada.
+      </p>
+<p class="u-polos-2-style-021">
+<i class="fa-solid fa-location-dot"></i>
+        Miraflores, Lima, Perú
+      </p>
+<div class="u-polos-2-style-022">
+<i class="fa-brands fa-cc-visa u-polos-2-style-023"></i>
+<i class="fa-brands fa-cc-mastercard u-polos-2-style-023"></i>
+<i class="fa-brands fa-cc-amex u-polos-2-style-023"></i>
+<i class="fa-brands fa-cc-paypal u-polos-2-style-024"></i>
+</div>
+</div>
+</div>
+<div class="u-polos-2-style-025">
+<p class="u-polos-2-style-026">© 2026 UNDERLINE</p>
+<div>
+<a class="u-polos-2-style-027" href="https://www.facebook.com/share/1HvULdpUGs/" rel="noopener noreferrer" target="_blank"><a href="https://www.facebook.com/share/1HvULdpUGs/" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-facebook"></i></a></a>
+<a class="u-polos-2-style-027" href="https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==" rel="noopener noreferrer" target="_blank"><a href="https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-instagram"></i></a></a>
+<a class="u-polos-2-style-027" href="https://youtube.com/@underlinepe?si=-djLfai0JESEORL5" rel="noopener noreferrer" target="_blank"><a href="https://youtube.com/@underlinepe?si=-djLfai0JESEORL5" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-youtube"></i></a></a>
+<a class="u-polos-2-style-027" href="https://www.tiktok.com/@underline.pe?_r=1&amp;_t=ZS-96dnWsqaedL" rel="noopener noreferrer" target="_blank"><a href="https://www.tiktok.com/@underline.pe?_r=1&amp;_t=ZS-96dnWsqaedL" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-tiktok"></i></a></a>
+</div>
+</div>
+</footer>
+<script>
+/* ================= FIX CLICK REDES POPUP ================= */
+(function(){
+  const redes = {
+    facebook: "https://www.facebook.com/share/1HvULdpUGs/",
+    instagram: "https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==",
+    youtube: "https://youtube.com/@underlinepe?si=-djLfai0JESEORL5",
+    tiktok: "https://www.tiktok.com/@underline.pe?_r=1&_t=ZS-96dnWsqaedL"
+  };
+
+  function detectarUrl(icono){
+    const cls = icono.className || "";
+    if(cls.includes("fa-facebook")) return redes.facebook;
+    if(cls.includes("fa-instagram")) return redes.instagram;
+    if(cls.includes("fa-youtube")) return redes.youtube;
+    if(cls.includes("fa-tiktok")) return redes.tiktok;
+    return null;
+  }
+
+  document.addEventListener("click", function(e){
+    const icono = e.target.closest("i.fa-brands");
+    if(!icono) return;
+
+    const url = detectarUrl(icono);
+    if(!url) return;
+
+    const dentroPopup = icono.closest("[class*='popup'], [id*='popup'], [class*='modal'], [id*='modal'], footer");
+    if(!dentroPopup) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    window.open(url, "_blank", "noopener,noreferrer");
+  }, true);
+})();
+</script>
+<!-- WHATSAPP FLOTANTE -->
+<div class="whatsapp-widget" id="whatsappWidget">
+<div class="whatsapp-bubble" id="whatsappBubble">
+<span>¿Necesitas ayuda?</span>
+<strong>Chatea con nosotros</strong>
+</div>
+<button aria-label="Abrir WhatsApp" class="whatsapp-btn" id="whatsappBtn" type="button">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+<div class="whatsapp-panel" id="whatsappPanel">
+<div class="whatsapp-header">
+<i class="fa-brands fa-whatsapp"></i>
+<div>
+<h3>Iniciar Conversación</h3>
+<p>¡Hola! Haz clic en uno de nuestro equipo para chatear en WhatsApp.</p>
+</div>
+</div>
+<div class="whatsapp-body">
+<p class="whatsapp-note">
+        Podemos tardar unos minutos en responder debido a la gran demanda.
+      </p>
+<a class="whatsapp-agent" href="https://wa.me/51942573739?text=Necesito%20informaci%C3%B3n%20sobre%20las%20prendas" rel="noopener noreferrer" target="_blank">
+<div class="agent-icon">
+<i class="fa-brands fa-whatsapp"></i>
+</div>
+<div>
+<h4>JAMIR</h4>
+<p>ASESOR DE VENTAS</p>
+</div>
+<i class="fa-brands fa-whatsapp agent-small"></i>
+</a>
+</div>
+</div>
+</div>
+
+<script>
+  (function () {
+    const whatsappWidget = document.getElementById("whatsappWidget");
+    const whatsappBtn = document.getElementById("whatsappBtn");
+
+    if (whatsappWidget && whatsappBtn) {
+      whatsappBtn.addEventListener("click", () => {
+        whatsappWidget.classList.toggle("active");
+      });
+    }
+  })();
+</script>
+<script>
+/* ================= WHATSAPP APARECE DESPUÉS DEL LOADING ================= */
+(function () {
+  function mostrarWhatsappCuandoTermineCarga() {
+    const loaders = [
+      ".preloader",
+      ".loader",
+      "#preloader",
+      "#loader",
+      ".loading-screen",
+      "#loading",
+      ".intro-loader"
+    ];
+
+    function hayLoaderVisible() {
+      return loaders.some(selector => {
+        const el = document.querySelector(selector);
+        if (!el) return false;
+
+        const st = window.getComputedStyle(el);
+        return st.display !== "none" &&
+               st.visibility !== "hidden" &&
+               parseFloat(st.opacity || "1") > 0.05;
+      });
+    }
+
+    const inicio = Date.now();
+
+    const intervalo = setInterval(() => {
+      const pasoTiempoMinimo = Date.now() - inicio > 1200;
+      const pasoTiempoMaximo = Date.now() - inicio > 6500;
+
+      if ((pasoTiempoMinimo && !hayLoaderVisible()) || pasoTiempoMaximo) {
+        document.body.classList.add("whatsapp-ready");
+        clearInterval(intervalo);
+      }
+    }, 250);
+  }
+
+  window.addEventListener("load", function () {
+    setTimeout(mostrarWhatsappCuandoTermineCarga, 300);
+  });
+})();
+</script>
+  <script src="js/underline-pro.js?v=sin-filtros-final"></script>
+<script data-under="adaptive-nav-js" src="js/underline-responsive-nav.js"></script>
+</body>
+</html>

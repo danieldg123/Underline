@@ -1,0 +1,1371 @@
+/* =========================================================
+   UNDERLINE — CSS externo para index.html
+   ---------------------------------------------------------
+   Archivo generado para limpiar el HTML.
+   Aquí se movieron los estilos que antes estaban dentro de
+   etiquetas <style> y atributos style="...".
+   ========================================================= */
+
+
+/* ================= BLOQUE CSS 1: movido desde <style> de index.html ================= */
+/* ================= PRELOADER UNDERLINE PRO CORREGIDO ================= */
+
+    #preloader {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      background: #050505;
+      z-index: 9999999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: all;
+      transition: opacity .8s ease, visibility .8s ease;
+    }
+
+    #preloader::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at center, rgba(255,255,255,.08), transparent 38%),
+        linear-gradient(120deg, transparent 20%, rgba(255,255,255,.04) 50%, transparent 75%);
+      opacity: .8;
+      animation: luzPreloader 3s ease-in-out infinite;
+    }
+
+    #preloader.oculto {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-content {
+      position: relative;
+      z-index: 2;
+      width: min(720px, 84vw);
+      text-align: center;
+      color: #fff;
+    }
+
+    .loader-logo-wrap {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 34px;
+      animation: logoEntrada .9s ease forwards;
+    }
+
+    .loader-logo-img {
+      width: min(430px, 66vw);
+      display: block;
+      opacity: 1;
+      filter:
+        drop-shadow(0 0 8px rgba(255,255,255,.55))
+        drop-shadow(0 0 22px rgba(255,255,255,.20));
+      animation: logoRespira 2.6s ease-in-out infinite;
+    }
+
+    .loader-glow {
+      position: absolute;
+      left: -20%;
+      top: 50%;
+      width: 140%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.9), transparent);
+      filter: blur(2px);
+      opacity: .45;
+      animation: brilloLogo 2.4s ease-in-out infinite;
+    }
+
+    .loader-subtitle {
+      margin: 0 0 42px;
+      font-size: 12px;
+      letter-spacing: 9px;
+      color: #aaa;
+      font-weight: 800;
+    }
+
+    .loader-bar {
+      width: 100%;
+      height: 2px;
+      background: rgba(255,255,255,.18);
+      overflow: hidden;
+    }
+
+    .loader-progress {
+      width: 0%;
+      height: 100%;
+      background: #fff;
+      box-shadow: 0 0 12px rgba(255,255,255,.8);
+      transition: width .22s ease;
+    }
+
+    .loader-bottom {
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #bcbcbc;
+      font-size: 12px;
+      letter-spacing: 5px;
+      font-weight: 800;
+    }
+
+    @keyframes logoEntrada {
+      from {
+        opacity: 0;
+        transform: translateY(25px) scale(.94);
+        filter: blur(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes logoRespira {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.025);
+        opacity: .96;
+      }
+    }
+
+    @keyframes brilloLogo {
+      0% {
+        transform: translateX(-45%);
+        opacity: 0;
+      }
+      40% {
+        opacity: .65;
+      }
+      100% {
+        transform: translateX(45%);
+        opacity: 0;
+      }
+    }
+
+    @keyframes luzPreloader {
+      0%, 100% {
+        transform: translateX(-20%);
+        opacity: .55;
+      }
+      50% {
+        transform: translateX(20%);
+        opacity: .85;
+      }
+    }
+
+
+/* ================= BLOQUE CSS 2: movido desde <style> de index.html ================= */
+/* ================= ANIMACIONES PREMIUM UNDERLINE ================= */
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    header .logo-img {
+      animation: underlineLogoEntrada .9s ease both;
+      transform-origin: center;
+    }
+
+    @keyframes underlineLogoEntrada {
+      from {
+        opacity: 0;
+        transform: translateY(-18px) scale(.96);
+        filter: blur(5px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    .nav-left > a,
+    .menu-dropdown > a {
+      position: relative;
+      transition: opacity .3s ease, transform .3s ease;
+    }
+
+    .nav-left > a::after,
+    .menu-dropdown > a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -7px;
+      width: 0;
+      height: 1px;
+      background: currentColor;
+      transition: width .35s ease;
+    }
+
+    .nav-left > a:hover,
+    .menu-dropdown > a:hover {
+      opacity: .85;
+      transform: translateY(-1px);
+    }
+
+    .nav-left > a:hover::after,
+    .menu-dropdown > a:hover::after {
+      width: 100%;
+    }
+
+    .nav-right i,
+    .currency {
+      transition: transform .28s ease, opacity .28s ease;
+    }
+
+    .nav-right i:hover,
+    .currency:hover {
+      transform: translateY(-2px) scale(1.08);
+      opacity: .85;
+    }
+
+    .hero {
+      overflow: hidden;
+    }
+
+    .hero-img {
+      animation: heroUnderlineZoom 7s ease-in-out infinite alternate;
+      transform-origin: center;
+      will-change: transform;
+    }
+
+    @keyframes heroUnderlineZoom {
+      from {
+        transform: scale(1);
+      }
+      to {
+        transform: scale(1.045);
+      }
+    }
+
+    .collection h2 {
+      opacity: 0;
+      transform: translateY(24px);
+      letter-spacing: 14px;
+      transition: opacity .9s ease, transform .9s ease, letter-spacing .9s ease;
+    }
+
+    .collection.animado h2 {
+      opacity: 1;
+      transform: translateY(0);
+      letter-spacing: 6px;
+    }
+
+    .card {
+      opacity: 0;
+      transform: translateY(44px);
+      transition: opacity .75s ease, transform .75s ease;
+      will-change: transform, opacity;
+    }
+
+    .card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .product-img {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-img img {
+      transition: transform .75s ease, filter .75s ease;
+      will-change: transform;
+    }
+
+    .card:hover .product-img img {
+      transform: scale(1.06);
+      filter: brightness(.88);
+    }
+
+    .card h3,
+    .card .precio {
+      transition: transform .35s ease, opacity .35s ease;
+    }
+
+    .card:hover h3,
+    .card:hover .precio {
+      transform: translateY(-2px);
+      opacity: .88;
+    }
+
+    .product-img .btn-carrito {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%) translateY(24px);
+      opacity: 0;
+      transition: opacity .35s ease, transform .35s ease, background .35s ease, color .35s ease;
+      z-index: 5;
+    }
+
+    .card:hover .btn-carrito {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .btn-carrito:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    .btn-ver-todos {
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s ease, background .3s ease, color .3s ease;
+    }
+
+    .btn-ver-todos::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 120%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+      transition: left .7s ease;
+    }
+
+    .btn-ver-todos:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-ver-todos:hover::before {
+      left: 120%;
+    }
+
+    .submenu-underline {
+      animation: submenuFade .25s ease both;
+    }
+
+    @keyframes submenuFade {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .popup-box {
+      animation: popupUnderlineIn .55s ease both;
+    }
+
+    @keyframes popupUnderlineIn {
+      from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .store-location-inline {
+      isolation: isolate;
+    }
+
+    .store-location-inline::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 35%, rgba(255,255,255,.12), transparent 65%);
+      transform: translateX(-120%);
+      transition: transform 1.1s ease;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .store-location-inline:hover::after {
+      transform: translateX(120%);
+    }
+
+    footer {
+      animation: footerUnderlineFade .9s ease both;
+    }
+
+    @keyframes footerUnderlineFade {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  
+    /* ==================================================
+       DROPDOWN FINAL UNDERLINE - FIX DEFINITIVO
+       Agregado sin cambiar tu estructura
+       ================================================== */
+
+    header,
+    .nav-left,
+    .menu-dropdown {
+      overflow: visible !important;
+    }
+
+    header {
+      z-index: 999999 !important;
+    }
+
+    .nav-left {
+      position: relative !important;
+      overflow: visible !important;
+      z-index: 999999 !important;
+    }
+
+    .menu-dropdown {
+      position: relative !important;
+      overflow: visible !important;
+      display: flex !important;
+      align-items: center !important;
+      height: 90px !important;
+    }
+
+    .menu-dropdown > a {
+      height: 90px !important;
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      color: #fff !important;
+      text-decoration: none !important;
+      cursor: pointer !important;
+    }
+
+    .menu-dropdown::after {
+      content: "";
+      position: absolute;
+      top: 90px;
+      left: 0;
+      width: 260px;
+      height: 26px;
+      background: transparent;
+      z-index: 999998;
+    }
+
+    .submenu-underline {
+      position: absolute !important;
+      top: 100% !important;
+      left: 0 !important;
+      width: 260px !important;
+      min-width: 260px !important;
+      background: #000 !important;
+      padding: 14px 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0 !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      transform: translateY(14px) !important;
+      pointer-events: none !important;
+      z-index: 999999 !important;
+      box-shadow: 0 20px 40px rgba(0,0,0,.45) !important;
+      transition: opacity .25s ease, transform .25s ease, visibility .25s ease !important;
+    }
+
+    .submenu-underline a {
+      display: block !important;
+      width: 100% !important;
+      padding: 14px 24px !important;
+      color: #fff !important;
+      background: transparent !important;
+      text-decoration: none !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 2px !important;
+      white-space: nowrap !important;
+      transition: background .25s ease, color .25s ease, padding-left .25s ease !important;
+    }
+
+    .submenu-underline a:hover {
+      background: #111 !important;
+      color: #b89b72 !important;
+      padding-left: 32px !important;
+    }
+
+    .menu-dropdown:hover .submenu-underline,
+    .menu-dropdown:focus-within .submenu-underline,
+    .menu-dropdown.active .submenu-underline,
+    .menu-dropdown.activo .submenu-underline {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: translateY(0) !important;
+      pointer-events: auto !important;
+    }
+
+    .menu-dropdown .fa-chevron-down {
+      transition: transform .25s ease !important;
+    }
+
+    .menu-dropdown:hover .fa-chevron-down,
+    .menu-dropdown.active .fa-chevron-down,
+    .menu-dropdown.activo .fa-chevron-down {
+      transform: rotate(180deg) !important;
+    }
+
+
+/* ================= BLOQUE CSS 3: movido desde <style> de index.html ================= */
+/* ===== FIX FINAL: DROPDOWN PEGADO AL TEXTO, SIN ESPACIO GRANDE ===== */
+    header,
+    header *,
+    .nav-left,
+    .menu-dropdown {
+      overflow: visible !important;
+    }
+
+    header {
+      z-index: 999999 !important;
+    }
+
+    .nav-left {
+      position: relative !important;
+      z-index: 999999 !important;
+    }
+
+    .menu-dropdown {
+      position: relative !important;
+      height: auto !important;
+      display: flex !important;
+      align-items: center !important;
+    }
+
+    .menu-dropdown > a {
+      height: auto !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      line-height: 1 !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      color: #fff !important;
+      text-decoration: none !important;
+      cursor: pointer !important;
+    }
+
+    .menu-dropdown::after {
+      content: "" !important;
+      position: absolute !important;
+      top: 100% !important;
+      left: 0 !important;
+      width: 260px !important;
+      height: 14px !important;
+      background: transparent !important;
+      z-index: 999998 !important;
+    }
+
+    .submenu-underline {
+      position: absolute !important;
+      top: calc(100% + 12px) !important;
+      left: 0 !important;
+      width: 260px !important;
+      min-width: 260px !important;
+      background: #000 !important;
+      padding: 14px 0 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      transform: translateY(6px) !important;
+      pointer-events: none !important;
+      z-index: 999999 !important;
+      box-shadow: 0 20px 40px rgba(0,0,0,.45) !important;
+      transition: opacity .25s ease, transform .25s ease, visibility .25s ease !important;
+      animation: none !important;
+    }
+
+    .submenu-underline a {
+      display: block !important;
+      width: 100% !important;
+      padding: 14px 24px !important;
+      color: #fff !important;
+      background: transparent !important;
+      text-decoration: none !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 2px !important;
+      white-space: nowrap !important;
+    }
+
+    .submenu-underline a:hover {
+      background: #111 !important;
+      color: #b89b72 !important;
+      padding-left: 32px !important;
+    }
+
+    .menu-dropdown:hover .submenu-underline,
+    .menu-dropdown:focus-within .submenu-underline,
+    .menu-dropdown.active .submenu-underline,
+    .menu-dropdown.activo .submenu-underline {
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: translateY(0) !important;
+      pointer-events: auto !important;
+    }
+
+
+/* ================= BLOQUE CSS 4: movido desde <style> de index.html ================= */
+/* ================= FIX BUSCADOR INDEX ================= */
+/* El buscador queda cerrado por defecto y solo abre al tocar la lupa */
+
+#buscadorPanel {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: min(520px, 100vw) !important;
+  height: 100vh !important;
+  background: #fff !important;
+  z-index: 10000000 !important;
+  padding: 35px 25px !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,.2) !important;
+  overflow-y: auto !important;
+  font-family: 'Inter', sans-serif !important;
+
+  transform: translateX(105%) !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+
+  transition:
+    transform .38s ease,
+    opacity .38s ease,
+    visibility .38s ease !important;
+}
+
+#buscadorPanel.abierto {
+  transform: translateX(0) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+body.buscador-abierto {
+  overflow: hidden !important;
+}
+
+#overlayBuscador {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.35);
+  z-index: 9999999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .35s ease, visibility .35s ease;
+}
+
+#overlayBuscador.abierto {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (max-width: 700px) {
+  #buscadorPanel {
+    width: 100vw !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 5: movido desde <style> de index.html ================= */
+/* ================= FIX BUSCADOR GLOBAL UNDERLINE ================= */
+#buscadorPanel {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: min(520px, 100vw) !important;
+  height: 100vh !important;
+  background: #fff !important;
+  z-index: 10000000 !important;
+  padding: 35px 25px !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,.2) !important;
+  overflow-y: auto !important;
+  transform: translateX(105%) !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: transform .38s ease, opacity .38s ease, visibility .38s ease !important;
+}
+
+#buscadorPanel.abierto {
+  transform: translateX(0) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+#overlayBuscador {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0,0,0,.35) !important;
+  z-index: 9999999 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: opacity .35s ease, visibility .35s ease !important;
+}
+
+#overlayBuscador.abierto {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+body.buscador-abierto {
+  overflow: hidden !important;
+}
+
+.busqueda-item-global {
+  display: grid;
+  grid-template-columns: 58px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+  color: #222;
+  text-decoration: none;
+}
+
+.busqueda-item-global img {
+  width: 55px;
+  height: 65px;
+  object-fit: contain;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+}
+
+.busqueda-item-global strong {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.busqueda-item-global span {
+  font-size: 13px;
+}
+
+.categoria-link-global {
+  display: inline-block;
+  margin: 6px 8px 8px 0;
+  padding: 9px 12px;
+  background: #111;
+  color: #fff !important;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+  #buscadorPanel {
+    width: 100vw !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 6: movido desde <style> de index.html ================= */
+/* ================= INDEX ACTUALIZADO PRODUCTOS ================= */
+#productos .collection .product-img {
+  background: #f1f1f1 !important;
+  aspect-ratio: 2 / 3 !important;
+  overflow: hidden !important;
+}
+
+#productos .collection .product-img img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #f1f1f1 !important;
+  padding: 0 !important;
+}
+
+#productos .collection .card {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+
+/* ================= BLOQUE CSS 7: movido desde <style> de index.html ================= */
+/* ================= FOOTER RESPONSIVE UNDERLINE ================= */
+@media (max-width: 850px) {
+  footer {
+    padding: 55px 28px 28px !important;
+    min-height: auto !important;
+  }
+
+  footer > div:first-child {
+    flex-direction: column !important;
+    gap: 45px !important;
+  }
+
+  footer > div:last-child {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 22px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 8: movido desde <style> de index.html ================= */
+/* ================= FOOTER REDES LINKS ================= */
+footer a[href*="facebook.com"],
+footer a[href*="instagram.com"],
+footer a[href*="youtube.com"],
+footer a[href*="tiktok.com"] {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+footer a[href*="facebook.com"]:hover,
+footer a[href*="instagram.com"]:hover,
+footer a[href*="youtube.com"]:hover,
+footer a[href*="tiktok.com"]:hover {
+  color: #b89b72 !important;
+}
+
+
+/* ================= BLOQUE CSS 9: movido desde <style> de index.html ================= */
+/* ================= FIX LINKS POPUP SIN CAMBIAR TAMAÑO ================= */
+.popup-social a,
+.newsletter-social a,
+.modal-social a,
+.popup-redes a,
+.social-icons a,
+.social-links a,
+[class*="popup"] a[href*="facebook.com"],
+[class*="popup"] a[href*="instagram.com"],
+[class*="popup"] a[href*="youtube.com"],
+[class*="popup"] a[href*="tiktok.com"] {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+
+.popup-social i,
+.newsletter-social i,
+.modal-social i,
+.popup-redes i,
+.social-icons i,
+.social-links i {
+  pointer-events: none !important;
+}
+
+
+/* ================= BLOQUE CSS 10: movido desde <style> de index.html ================= */
+/* ================= FIX WHATSAPP: OCULTO EN LOADING + ICONO MÁS CHICO ================= */
+.whatsapp-widget {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  right: 22px !important;
+  bottom: 22px !important;
+  transition: opacity .35s ease, visibility .35s ease !important;
+}
+
+body.whatsapp-ready .whatsapp-widget {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* Icono más chico */
+.whatsapp-btn {
+  width: 58px !important;
+  height: 58px !important;
+  font-size: 34px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,.20) !important;
+}
+
+.whatsapp-widget.active .whatsapp-btn::before {
+  font-size: 40px !important;
+}
+
+/* Burbuja ajustada al nuevo tamaño */
+.whatsapp-bubble {
+  right: 72px !important;
+  bottom: 4px !important;
+  width: 175px !important;
+  padding: 12px 16px !important;
+  font-size: 13px !important;
+}
+
+/* Panel ajustado al nuevo botón */
+.whatsapp-panel {
+  bottom: 76px !important;
+}
+
+@media (max-width: 520px) {
+  .whatsapp-btn {
+    width: 54px !important;
+    height: 54px !important;
+    font-size: 31px !important;
+  }
+
+  .whatsapp-panel {
+    bottom: 72px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 11: movido desde <style> de index.html ================= */
+.store-img-animada {
+  transition: transform 0.15s linear, filter 0.5s ease;
+  will-change: transform;
+}
+
+.store-text-animado {
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.store-location-inline.activo .store-text-animado {
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+.store-location-inline:hover .store-img-animada {
+  filter: brightness(45%) !important;
+}
+
+
+/* ================= BLOQUE CSS 12: movido desde <style> de index.html ================= */
+.whatsapp-widget {
+    position: fixed;
+    right: 26px;
+    bottom: 26px;
+    z-index: 9999999;
+    font-family: 'Inter', Arial, sans-serif;
+  }
+
+  .whatsapp-bubble {
+    position: absolute;
+    right: 84px;
+    bottom: 8px;
+    width: 190px;
+    background: #f5f7f9;
+    color: #111;
+    padding: 14px 18px;
+    border-radius: 6px;
+    box-shadow: 0 12px 25px rgba(0,0,0,.08);
+    font-size: 14px;
+  }
+
+  .whatsapp-bubble span,
+  .whatsapp-bubble strong {
+    display: block;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .whatsapp-btn {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: none;
+    background: #2dbb4f;
+    color: #fff;
+    font-size: 42px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,.22);
+    transition: transform .25s ease, background .25s ease;
+  }
+
+  .whatsapp-btn:hover {
+    transform: scale(1.05);
+    background: #23a844;
+  }
+
+  .whatsapp-panel {
+    position: absolute;
+    right: 0;
+    bottom: 90px;
+    width: 430px;
+    background: #fff;
+    border-radius: 0 0 14px 14px;
+    overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0,0,0,.18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(18px);
+    pointer-events: none;
+    transition: .28s ease;
+  }
+
+  .whatsapp-widget.active .whatsapp-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .whatsapp-widget.active .whatsapp-bubble {
+    display: none;
+  }
+
+  .whatsapp-widget.active .whatsapp-btn i {
+    display: none;
+  }
+
+  .whatsapp-widget.active .whatsapp-btn::before {
+    content: "×";
+    font-size: 48px;
+    line-height: 1;
+  }
+
+  .whatsapp-header {
+    background: #2dbb4f;
+    color: #fff;
+    padding: 24px 28px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .whatsapp-header i {
+    font-size: 42px;
+  }
+
+  .whatsapp-header h3 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    font-weight: 800;
+  }
+
+  .whatsapp-header p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .whatsapp-body {
+    padding: 22px;
+  }
+
+  .whatsapp-note {
+    margin: 0 0 18px;
+    color: #9aa3ad;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .whatsapp-agent {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #f3f5f7;
+    border-left: 3px solid #2dbb4f;
+    padding: 18px;
+    text-decoration: none;
+    color: #111;
+    transition: transform .25s ease, background .25s ease;
+  }
+
+  .whatsapp-agent:hover {
+    background: #eaf7ee;
+    transform: translateX(3px);
+  }
+
+  .agent-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #5bd878;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+  }
+
+  .whatsapp-agent h4 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #4a4f55;
+  }
+
+  .whatsapp-agent p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #9aa3ad;
+  }
+
+  .agent-small {
+    margin-left: auto;
+    color: #2dbb4f;
+    font-size: 24px;
+  }
+
+  @media (max-width: 520px) {
+    .whatsapp-panel {
+      width: calc(100vw - 32px);
+      right: -10px;
+    }
+
+    .whatsapp-bubble {
+      display: none;
+    }
+  }
+
+
+/* Inline CSS movido desde <i> en index.html. */
+.u-index-style-001 {
+  cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-002 {
+  color:white; text-decoration:none;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-003 {
+  position:relative; color:white; text-decoration:none;
+}
+
+
+/* Inline CSS movido desde <span> en index.html. */
+.u-index-style-004 {
+  position:absolute; top:-8px; right:-10px; background:#b89b72; color:#fff; font-size:11px; padding:3px 6px; border-radius:50%;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-005 {
+  text-decoration:none; color:inherit;
+}
+
+
+/* Inline CSS movido desde <section> en index.html. */
+.u-index-style-006 {
+  width:100vw; height:100vh; position:relative; overflow:hidden; margin-top:-60px; margin-left:calc(50% - 50vw); margin-right:calc(50% - 50vw); background:#000;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-007 {
+  display:block; width:100%; height:100%; position:relative; text-decoration:none;
+}
+
+
+/* Inline CSS movido desde <img> en index.html. */
+.u-index-style-008 {
+  width:100%; height:100%; object-fit:cover; object-position:center; display:block; filter:brightness(60%);
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-009 {
+  position:absolute; top:50%; left:50%; transform:translate(-50%, -40%); text-align:center; color:white; z-index:10; opacity:0;
+}
+
+
+/* Inline CSS movido desde <p> en index.html. */
+.u-index-style-010 {
+  font-size:16px; letter-spacing:6px; font-weight:600; margin-bottom:12px;
+}
+
+
+/* Inline CSS movido desde <h2> en index.html. */
+.u-index-style-011 {
+  font-size:58px; letter-spacing:8px; font-weight:500; margin:0;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-012 {
+  position:fixed; top:0; right:0; width:520px; height:100vh; background:#fff; z-index:99999; padding:35px 25px; box-shadow:-4px 0 20px rgba(0,0,0,.2); transition:.4s ease; overflow-y:auto; font-family:'Inter', sans-serif;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-013 {
+  display:flex; align-items:center; background:#eee; border-radius:35px; padding:14px 18px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <input> en index.html. */
+.u-index-style-014 {
+  flex:1; border:none; background:transparent; outline:none; font-size:18px; text-transform:uppercase;
+}
+
+
+/* Inline CSS movido desde <button> en index.html. */
+.u-index-style-015 {
+  border:none; background:transparent; font-size:24px; cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <i> en index.html. */
+.u-index-style-016 {
+  font-size:20px; margin-left:15px;
+}
+
+
+/* Inline CSS movido desde <h4> en index.html. */
+.u-index-style-017 {
+  font-size:13px; margin-bottom:12px;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-018 {
+  border-top:1px solid #ddd; padding-top:15px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-019 {
+  border-top:1px solid #ddd;
+}
+
+
+/* Inline CSS movido desde <footer> en index.html. */
+.u-index-style-020 {
+  width:100vw; min-height:60vh; box-sizing:border-box; display:flex; flex-direction:column; justify-content:space-between; margin-left:calc(50% - 50vw); margin-top:auto; background:#fff; color:#000; padding:80px 80px 35px; font-family:'Inter', sans-serif;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-021 {
+  display:flex; justify-content:space-between; gap:120px;
+}
+
+
+/* Inline CSS movido desde <h3> en index.html. */
+.u-index-style-022 {
+  letter-spacing:6px; margin-bottom:30px;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-023 {
+  display:block; color:#555; text-decoration:none; margin-bottom:18px;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-024 {
+  display:inline-block; margin-top:15px; border:1px solid #000; padding:12px 18px; color:#000; text-decoration:none; font-size:14px;
+}
+
+
+/* Inline CSS movido desde <i> en index.html. */
+.u-index-style-025 {
+  margin-right:10px;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-026 {
+  max-width:650px;
+}
+
+
+/* Inline CSS movido desde <h3> en index.html. */
+.u-index-style-027 {
+  margin-bottom:25px;
+}
+
+
+/* Inline CSS movido desde <p> en index.html. */
+.u-index-style-028 {
+  color:#444; line-height:1.7; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <p> en index.html. */
+.u-index-style-029 {
+  color:#000; margin-top:25px; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-030 {
+  margin-top:25px;
+}
+
+
+/* Inline CSS movido desde <i> en index.html. */
+.u-index-style-031 {
+  font-size:34px; margin-right:15px; color:#000;
+}
+
+
+/* Inline CSS movido desde <i> en index.html. */
+.u-index-style-032 {
+  font-size:34px; color:#000;
+}
+
+
+/* Inline CSS movido desde <div> en index.html. */
+.u-index-style-033 {
+  margin-top:70px; padding-top:30px; border-top:1px solid #ddd; display:flex; justify-content:space-between; align-items:center;
+}
+
+
+/* Inline CSS movido desde <p> en index.html. */
+.u-index-style-034 {
+  color:#777; font-size:13px;
+}
+
+
+/* Inline CSS movido desde <a> en index.html. */
+.u-index-style-035 {
+  color:#000; margin-left:22px; font-size:22px;
+}
+
+
+
+/* ==================================================
+   FIX: preloader/popup solo una vez + sin franja superior
+   ================================================== */
+html.ul-skip-preloader #preloader {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+html.ul-skip-popup #popupOferta {
+  display: none;
+}
+
+body.ul-has-adaptive-header.popup-activo {
+  padding-top: 0 !important;
+}
+
+body.popup-activo .popup-overlay {
+  inset: 0 !important;
+  min-height: 100dvh !important;
+  background: rgba(0, 0, 0, 0.82) !important;
+  align-items: center !important;
+  justify-content: center !important;
+}

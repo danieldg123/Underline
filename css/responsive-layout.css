@@ -1,0 +1,704 @@
+/* =========================================================
+   UNDERLINE — Diseño Responsivo con Flexbox y Grid Layout
+   ---------------------------------------------------------
+   Este archivo concentra reglas generales de maquetación.
+   - Flexbox se usa para alinear navegación, barras superiores,
+     footer, botones y grupos de elementos.
+   - CSS Grid se usa para catálogos, productos recomendados,
+     detalle de producto y layout del carrito.
+   - Las reglas están pensadas para complementar cada CSS de página.
+   ========================================================= */
+
+/* Evita que padding y bordes rompan los anchos responsive. */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Base responsive para imágenes y medios. */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Flexbox: navegación y grupos horizontales. */
+.nav-left,
+.nav-right,
+.top-bar,
+.footer-underline-top,
+.footer-underline-bottom,
+.footer-main-under,
+.footer-bottom-under,
+.sizes,
+.cart-actions,
+.footer-social,
+.footer-social-under,
+.footer-payments,
+.footer-payments-under {
+  display: flex;
+}
+
+/* Grid: catálogos y secciones de productos. */
+.grid,
+.recommend-grid-under {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Grid: estructuras principales que necesitan columnas. */
+.product-detail,
+.cart-layout {
+  display: grid;
+}
+
+/* Desktop medio: reduce a 3 columnas cuando el ancho baja. */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablet: 2 columnas y layouts principales en una columna. */
+@media (max-width: 900px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-detail,
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .top-bar,
+  .footer-underline-top,
+  .footer-underline-bottom,
+  .footer-main-under,
+  .footer-bottom-under {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Móvil: mantiene lectura cómoda y evita desbordes. */
+@media (max-width: 560px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 14px;
+  }
+
+  .collection-page,
+  .cart-page,
+  .recommend-section-under {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+/* Móvil pequeño: una columna cuando el espacio es muy limitado. */
+@media (max-width: 380px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   FIX FINAL RESPONSIVE — COMPATIBLE CON TODOS LOS DISPOSITIVOS
+   ---------------------------------------------------------
+   Objetivo:
+   1. Evitar desbordes horizontales en móviles.
+   2. Usar Flexbox para navegación, footer, formularios y botones.
+   3. Usar Grid Layout para catálogos, recomendados y carrito.
+   4. Mantener imágenes proporcionales sin romper rutas.
+   5. Mejorar el popup, header y cards en pantallas pequeñas.
+   ========================================================= */
+
+/* Base global: evita scroll lateral en todos los HTML. */
+html,
+body {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* Imágenes globales: si la carpeta images existe, las rutas cargan sin deformarse. */
+img {
+  max-width: 100% !important;
+  height: auto;
+}
+
+/* Header responsive: se organiza con Flexbox/Grid sin romper el logo. */
+header,
+.header-solid {
+  box-sizing: border-box !important;
+}
+
+.logo-img,
+.loader-logo-img {
+  object-fit: contain !important;
+  object-position: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Catálogos: Grid Layout adaptable para escritorio, tablet y móvil. */
+.grid,
+.recommend-grid-under {
+  display: grid !important;
+  width: 100% !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+/* Cards: evitan cortes raros y mantienen productos alineados. */
+.card,
+.recommend-card-under {
+  min-width: 0 !important;
+}
+
+.product-img,
+.recommend-img-wrap,
+.recommend-img-under {
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+.product-img img,
+.recommend-img-wrap img,
+.recommend-img-under img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+/* Popup: evita que se salga de pantalla en celulares. */
+.popup-overlay {
+  padding: 18px !important;
+}
+
+.popup-box {
+  max-width: min(920px, 96vw) !important;
+  max-height: 92dvh !important;
+  overflow-y: auto !important;
+}
+
+.popup-form input,
+.popup-form select,
+.telefono-box input {
+  max-width: 100% !important;
+}
+
+/* Buscador lateral: ocupa todo el ancho en móvil. */
+#buscadorPanel {
+  max-width: 100vw !important;
+}
+
+/* Botones de carrito en pantallas táctiles: visibles para que el usuario pueda tocar. */
+@media (hover: none) {
+  .btn-carrito,
+  .recommend-cart-btn,
+  .product-img .btn-carrito {
+    opacity: 1 !important;
+    transform: translateX(-50%) translateY(0) !important;
+  }
+}
+
+/* Laptop / tablet grande: 3 columnas cuando 4 ya queda apretado. */
+@media (max-width: 1200px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Tablet: estructura principal en una columna y grids de 2 columnas. */
+@media (max-width: 900px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 26px 16px !important;
+  }
+
+  .product-detail,
+  .cart-layout {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .product-info,
+  .cart-summary {
+    position: static !important;
+    max-width: 100% !important;
+  }
+
+  .top-bar,
+  .footer-underline-top,
+  .footer-underline-bottom,
+  .footer-main-under,
+  .footer-bottom-under {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 22px !important;
+  }
+
+  footer,
+  .footer-underline,
+  .underline-footer {
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+  }
+}
+
+/* Móviles: header compacto, logo visible y contenido sin cortes. */
+@media (max-width: 700px) {
+  header,
+  .header-solid {
+    height: auto !important;
+    min-height: 86px !important;
+    padding: 14px 14px !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 12px 18px !important;
+  }
+
+  .logo-link {
+    order: -1 !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .logo-img {
+    width: 135px !important;
+    height: auto !important;
+    max-height: 50px !important;
+    display: block !important;
+  }
+
+  .nav-left,
+  .nav-right {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 14px 18px !important;
+  }
+
+  .nav-left > a,
+  .menu-dropdown > a {
+    font-size: 12px !important;
+    letter-spacing: 1.5px !important;
+    white-space: nowrap !important;
+  }
+
+  .nav-right {
+    font-size: 20px !important;
+  }
+
+  .currency {
+    font-size: 14px !important;
+  }
+
+  .collection-page,
+  .products,
+  .cart-page,
+  .recommend-section-under {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .collection h2,
+  .collection-title,
+  .recommend-title-under,
+  .cart-title {
+    font-size: clamp(24px, 8vw, 36px) !important;
+    letter-spacing: 6px !important;
+    text-align: center !important;
+  }
+
+  .popup-box {
+    width: 96vw !important;
+    max-height: 90dvh !important;
+  }
+
+  .popup-img {
+    display: none !important;
+  }
+
+  .popup-content {
+    width: 100% !important;
+    padding: 32px 24px !important;
+  }
+
+  #buscadorPanel {
+    width: 100vw !important;
+  }
+}
+
+/* Celulares pequeños: 1 columna si 2 columnas queda demasiado apretado. */
+@media (max-width: 390px) {
+  .grid,
+  .recommend-grid-under {
+    grid-template-columns: 1fr !important;
+  }
+
+  .nav-left > a,
+  .menu-dropdown > a {
+    font-size: 11px !important;
+  }
+
+  .popup-content {
+    padding: 28px 18px !important;
+  }
+}
+
+
+/* =========================================================
+   FIX FINAL MULTIDISPOSITIVO — FLEXBOX + GRID LAYOUT
+   ---------------------------------------------------------
+   Estas reglas corrigen dispositivos pequeños, tablets,
+   plegables y pantallas grandes sin romper el diseño desktop.
+   ========================================================= */
+
+/* Mantiene el ancho real de la página y evita scroll horizontal. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Imágenes de fondos en secciones: siempre cubren el bloque sin romperse. */
+.hero-collection,
+.collection-hero,
+.about-image,
+.store-location-inline,
+[class*="hero"] {
+  background-position: center !important;
+  background-size: cover !important;
+}
+
+/* Grid responsivo para catálogos y recomendados. */
+.grid,
+.recommend-grid-under,
+#gridProductos {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: clamp(14px, 2vw, 34px) !important;
+}
+
+/* Flexbox responsivo para header, footer y barras superiores. */
+header,
+.header-solid,
+.nav-left,
+.nav-right,
+.top-bar,
+.footer-underline-top,
+.footer-underline-bottom,
+.footer-main-under,
+.footer-bottom-under {
+  min-width: 0;
+}
+
+/* iPad, tablets horizontales y pantallas medianas. */
+@media (max-width: 1180px) {
+  .grid,
+  .recommend-grid-under,
+  #gridProductos {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .product-detail,
+  .cart-layout,
+  .about-grid,
+  .simple-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .footer-underline-top,
+  .footer-main-under {
+    gap: 48px !important;
+  }
+}
+
+/* Tablets verticales y celulares grandes. */
+@media (max-width: 900px) {
+  header,
+  .header-solid {
+    height: auto !important;
+    min-height: 86px !important;
+    padding: 16px 18px !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 14px !important;
+  }
+
+  .logo-img {
+    height: auto !important;
+    max-height: 54px !important;
+    max-width: 190px !important;
+    object-fit: contain !important;
+  }
+
+  .nav-left,
+  .nav-right {
+    width: 100% !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
+    gap: 14px 18px !important;
+  }
+
+  .nav-left > a,
+  .menu-dropdown > a {
+    font-size: 12px !important;
+    letter-spacing: 1.6px !important;
+  }
+
+  .collection-page,
+  .simple-page,
+  .cart-page,
+  .product-detail {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .top-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 16px !important;
+  }
+
+  .sort-wrap {
+    width: 100% !important;
+  }
+
+  .footer-underline,
+  footer {
+    padding: 55px 28px 35px !important;
+    min-height: auto !important;
+  }
+
+  .footer-underline-top,
+  .footer-main-under {
+    flex-direction: column !important;
+    gap: 42px !important;
+  }
+
+  .footer-underline-bottom,
+  .footer-bottom-under {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 20px !important;
+  }
+}
+
+/* Celulares pequeños: iPhone SE, Galaxy S, Pixel y similares. */
+@media (max-width: 560px) {
+  .grid,
+  .recommend-grid-under,
+  #gridProductos {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 12px !important;
+  }
+
+  .product-img,
+  .recommend-img-wrap {
+    aspect-ratio: 2 / 3 !important;
+  }
+
+  .card h3,
+  .recommend-card-under h3 {
+    font-size: 12px !important;
+    letter-spacing: 2.6px !important;
+    line-height: 1.35 !important;
+  }
+
+  .precio,
+  .recommend-price {
+    font-size: 13px !important;
+  }
+
+  .page-title,
+  .collection-title,
+  .hero-collection h1,
+  .collection-hero h1 {
+    font-size: clamp(34px, 12vw, 58px) !important;
+    letter-spacing: 6px !important;
+    word-break: break-word !important;
+  }
+
+  .popup-box,
+  .popup-content,
+  .modal-content {
+    width: min(94vw, 430px) !important;
+    max-height: 92vh !important;
+    overflow-y: auto !important;
+  }
+
+  .popup-form input,
+  .popup-form select,
+  .popup-form button {
+    width: 100% !important;
+    min-height: 52px !important;
+  }
+
+  .telefono-box {
+    display: grid !important;
+    grid-template-columns: 88px 1fr !important;
+    gap: 8px !important;
+  }
+
+  #buscadorPanel {
+    width: 100vw !important;
+  }
+}
+
+/* Dispositivos extremadamente angostos. */
+@media (max-width: 380px) {
+  .grid,
+  .recommend-grid-under,
+  #gridProductos {
+    grid-template-columns: 1fr !important;
+  }
+
+  .nav-left,
+  .nav-right {
+    gap: 12px !important;
+  }
+
+  .nav-left > a,
+  .menu-dropdown > a {
+    font-size: 11px !important;
+    letter-spacing: 1.2px !important;
+  }
+}
+
+/* Pantallas grandes: mantiene el catálogo ordenado sin estirarlo demasiado. */
+@media (min-width: 1440px) {
+  .collection-page,
+  .cart-page,
+  .recommend-section-under,
+  .simple-page {
+    max-width: 1680px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+/* ==================================================
+   FIX FINAL POPUP MÓVIL - HEADER NO DEBE TAPAR POPUP
+   ================================================== */
+body.popup-activo header,
+body.popup-activo .header-solid {
+  display: none !important;
+}
+
+body.popup-activo {
+  overflow: hidden !important;
+}
+
+.popup-overlay {
+  z-index: 999999999 !important;
+}
+
+.popup-overlay .popup-box {
+  position: relative !important;
+  z-index: 1000000000 !important;
+}
+
+@media (max-width: 430px) {
+  .popup-overlay {
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px !important;
+    overflow-y: auto !important;
+  }
+
+  .popup-box {
+    width: 92vw !important;
+    max-width: 92vw !important;
+    max-height: 92vh !important;
+    overflow-y: auto !important;
+    display: block !important;
+    border-radius: 8px !important;
+  }
+
+  .popup-img {
+    height: 120px !important;
+    min-height: 120px !important;
+  }
+
+  .popup-img img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  .popup-content {
+    padding: 22px !important;
+  }
+
+  .popup-close {
+    top: 14px !important;
+    right: 14px !important;
+    z-index: 1000000001 !important;
+  }
+
+  .popup-subtitle {
+    font-size: 11px !important;
+    letter-spacing: 4px !important;
+    margin-top: 0 !important;
+  }
+
+  .popup-content h2 {
+    font-size: 34px !important;
+    line-height: 0.95 !important;
+    margin: 8px 0 12px !important;
+  }
+
+  .popup-text {
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+  }
+
+  .popup-form input,
+  .popup-form select,
+  .popup-form button {
+    width: 100% !important;
+    height: 56px !important;
+    font-size: 15px !important;
+  }
+
+  .telefono-box {
+    display: grid !important;
+    grid-template-columns: 110px 1fr !important;
+    gap: 10px !important;
+  }
+
+  .popup-social {
+    margin-top: 22px !important;
+    padding-bottom: 10px !important;
+  }
+
+  .popup-social a {
+    font-size: 25px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .popup-box {
+    width: 94vw !important;
+    max-width: 94vw !important;
+  }
+
+  .telefono-box {
+    grid-template-columns: 92px 1fr !important;
+  }
+
+  .popup-content h2 {
+    font-size: 30px !important;
+  }
+}

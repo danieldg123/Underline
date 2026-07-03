@@ -1,0 +1,1703 @@
+/* =========================================================
+   UNDERLINE — CSS externo para accesorios.html
+   ---------------------------------------------------------
+   Archivo generado para limpiar el HTML.
+   Aquí se movieron los estilos que antes estaban dentro de
+   etiquetas <style> y atributos style="...".
+   ========================================================= */
+
+
+/* ================= BLOQUE CSS 1: movido desde <style> de accesorios.html ================= */
+* {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', Arial, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    /* ================= HEADER + DROPDOWN ================= */
+
+    header,
+    .header-solid,
+    .nav-left,
+    .menu-dropdown {
+      overflow: visible !important;
+    }
+
+    .header-solid {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 90px;
+      background: #000;
+      z-index: 999999 !important;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 38px;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      position: relative;
+      z-index: 999999;
+    }
+
+    .nav-left > a,
+    .menu-dropdown > a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .menu-dropdown {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-dropdown > a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .menu-dropdown::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 270px;
+      height: 18px;
+      background: transparent;
+      z-index: 1000000;
+    }
+
+    .submenu-underline {
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 0;
+      width: 270px;
+      min-width: 270px;
+      background: #000;
+      padding: 16px 0;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      pointer-events: none;
+      z-index: 1000002;
+      box-shadow: 0 22px 45px rgba(0,0,0,.45);
+      transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+    }
+
+    .submenu-underline a {
+      display: block;
+      width: 100%;
+      padding: 15px 26px;
+      color: #fff;
+      background: transparent;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2.4px;
+      white-space: nowrap;
+      transition: background .25s ease, color .25s ease, padding-left .25s ease;
+      text-transform: uppercase;
+    }
+
+    .submenu-underline a:hover {
+      background: #111;
+      color: #b89b72;
+      padding-left: 34px;
+    }
+
+    .menu-dropdown:hover .submenu-underline,
+    .menu-dropdown:focus-within .submenu-underline,
+    .menu-dropdown.active .submenu-underline {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .menu-dropdown .fa-chevron-down {
+      transition: transform .25s ease;
+    }
+
+    .menu-dropdown:hover .fa-chevron-down,
+    .menu-dropdown.active .fa-chevron-down {
+      transform: rotate(180deg);
+    }
+
+    .logo-img {
+      height: 52px;
+      display: block;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: #fff;
+      font-size: 20px;
+    }
+
+    .nav-right a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .currency-box {
+      position: relative;
+    }
+
+    .currency {
+      background: transparent;
+      border: none;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 800;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .currency img {
+      width: 26px;
+      height: 18px;
+      object-fit: cover;
+    }
+
+    .currency-menu {
+      position: absolute;
+      top: 36px;
+      right: 0;
+      width: 210px;
+      background: #000;
+      padding: 10px 0;
+      display: none;
+      box-shadow: 0 18px 35px rgba(0,0,0,.35);
+      z-index: 999999;
+    }
+
+    .currency-menu.active {
+      display: block;
+    }
+
+    .currency-menu a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 15px;
+      color: #fff;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .currency-menu a:hover {
+      background: #111;
+      color: #b89b72;
+    }
+
+    /* ================= POLOS PAGE ================= */
+
+    .collection-page {
+      width: 100%;
+      padding: 145px 38px 90px;
+    }
+
+    .collection-title {
+      display: none;
+    }
+
+    .top-bar {
+      width: 100%;
+      margin: 0 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    #contadorProductos {
+      font-size: 17px;
+      color: #000;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .sort-wrap {
+      position: relative;
+      width: 370px;
+    }
+
+    .sort-wrap select {
+      width: 100%;
+      height: 54px;
+      border: 1px solid #111;
+      background: #fff;
+      color: #000;
+      padding: 0 18px;
+      font-size: 17px;
+      cursor: pointer;
+      appearance: none;
+      outline: none;
+    }
+
+    .sort-wrap i {
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: #111;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 34px 26px;
+      margin-top: 18px;
+    }
+
+    .card {
+      text-align: center;
+      background: #fff;
+    }
+
+    .product-img {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background: #f1f1f1;
+      overflow: hidden;
+    }
+
+    .product-img a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .55s ease, filter .55s ease;
+    }
+
+    .card:hover .product-img img {
+      transform: scale(1.045);
+      filter: brightness(.95);
+    }
+
+    .btn-carrito {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%) translateY(18px);
+      opacity: 0;
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 13px 22px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: opacity .3s ease, transform .3s ease, background .3s ease;
+    }
+
+    .card:hover .btn-carrito {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .btn-carrito:hover {
+      background: #b89b72;
+    }
+
+    .card h3 {
+      margin: 14px 0 5px;
+      font-size: 16px;
+      letter-spacing: 5px;
+      color: #000;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .precio {
+      margin: 0;
+      font-size: 14px;
+      color: #000;
+    }
+
+    .card > a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ================= BUSCADOR ================= */
+
+    #buscadorPanel {
+      position: fixed;
+      top: 0;
+      right: -520px;
+      width: 520px;
+      height: 100vh;
+      background: #fff;
+      z-index: 9999999;
+      padding: 35px 25px;
+      box-shadow: -4px 0 20px rgba(0,0,0,.2);
+      transition: .4s ease;
+      overflow-y: auto;
+      font-family: 'Inter', sans-serif;
+    }
+
+    @media (max-width: 1100px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .sort-wrap {
+        width: 300px;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .header-solid {
+        padding: 0 18px;
+      }
+
+      .nav-left {
+        gap: 14px;
+      }
+
+      .nav-left > a,
+      .menu-dropdown > a {
+        font-size: 11px;
+      }
+
+      .collection-page {
+        padding: 125px 18px 70px;
+      }
+
+      .top-bar {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+      }
+
+      .sort-wrap {
+        width: 100%;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 26px 14px;
+      }
+
+      .card h3 {
+        font-size: 12px;
+        letter-spacing: 3px;
+      }
+
+      #buscadorPanel {
+        width: 100%;
+        right: -100%;
+      }
+    }
+
+    /* ===== FIX: links de productos nunca azules/subrayados ===== */
+    .card a,
+    .card a:visited,
+    .card a:hover,
+    .card a:active {
+      color: inherit !important;
+      text-decoration: none !important;
+    }
+
+    .product-img a {
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      line-height: inherit !important;
+    }
+
+    .product-img img {
+      color: transparent !important;
+      font-size: 0 !important;
+    }
+
+    /* ===== FIX: catálogo centrado y sin cortes raros ===== */
+    .collection-page {
+      width: 100% !important;
+      margin: 0 !important;
+      max-width: none !important;
+      padding-left: 38px !important;
+      padding-right: 38px !important;
+      background: #fff !important;
+    }
+
+    .grid {
+      width: 100% !important;
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+    }
+
+
+/* ================= BLOQUE CSS 2: movido desde <style> de accesorios.html ================= */
+/* ===== FIX FINAL: QUE SE VEAN LAS OPCIONES DE VER TODO Y COLECCIONES ===== */
+
+.header-solid,
+.header-solid * {
+  overflow: visible !important;
+}
+
+.header-solid {
+  z-index: 9999999 !important;
+}
+
+.nav-left {
+  position: relative !important;
+  z-index: 9999999 !important;
+}
+
+.menu-dropdown {
+  position: relative !important;
+  overflow: visible !important;
+  z-index: 9999999 !important;
+}
+
+.menu-dropdown > a {
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  line-height: 1 !important;
+}
+
+.submenu-underline {
+  position: absolute !important;
+  top: calc(100% + 22px) !important;
+  left: 0 !important;
+  width: 310px !important;
+  min-width: 310px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 20px 0 !important;
+  background: #000 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transform: translateY(8px) !important;
+  pointer-events: none !important;
+  z-index: 99999999 !important;
+  box-shadow: 0 28px 55px rgba(0,0,0,.38) !important;
+  transition: opacity .25s ease, transform .25s ease, visibility .25s ease !important;
+}
+
+.submenu-underline a,
+.submenu-underline a:visited,
+.submenu-underline a:hover,
+.submenu-underline a:active {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  padding: 16px 32px !important;
+  margin: 0 !important;
+  color: #fff !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  font-size: 15px !important;
+  line-height: 1.2 !important;
+  font-weight: 900 !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+.submenu-underline a:hover {
+  color: #b89b72 !important;
+  background: #111 !important;
+  padding-left: 42px !important;
+}
+
+.menu-dropdown:hover .submenu-underline,
+.menu-dropdown:focus-within .submenu-underline,
+.menu-dropdown.active .submenu-underline,
+.menu-dropdown.activo .submenu-underline {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+
+/* ================= BLOQUE CSS 3: movido desde <style> de accesorios.html ================= */
+/* ===== DROPDOWN SOLO HOVER COMO INDEX ===== */
+.menu-dropdown:hover .submenu-underline,
+.menu-dropdown:focus-within .submenu-underline {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+.menu-dropdown:hover .fa-chevron-down,
+.menu-dropdown:focus-within .fa-chevron-down {
+  transform: rotate(180deg) !important;
+}
+
+/* Puente para que no se cierre al bajar el mouse */
+.menu-dropdown::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  width: 310px !important;
+  height: 30px !important;
+  background: transparent !important;
+  z-index: 99999998 !important;
+}
+
+
+/* ================= BLOQUE CSS 4: movido desde <style> de accesorios.html ================= */
+/* ================= PAGINACIÓN + FOOTER UNDERLINE ================= */
+
+.paginacion-catalogo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 26px;
+  margin: 65px 0 80px;
+  font-family: 'Inter', sans-serif;
+}
+
+.paginacion-catalogo a,
+.paginacion-catalogo button {
+  border: none;
+  background: transparent;
+  color: #111;
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.paginacion-catalogo .pagina-activa {
+  color: #f2b2b2;
+}
+
+.paginacion-catalogo .pagina-next {
+  width: 54px;
+  height: 54px;
+  background: #111;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: .25s ease;
+}
+
+.paginacion-catalogo .pagina-next:hover {
+  background: #b89b72;
+}
+
+.footer-underline {
+  width: 100vw;
+  min-height: 60vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: calc(50% - 50vw);
+  background: #fff;
+  color: #000;
+  padding: 80px 80px 35px;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-underline-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 120px;
+}
+
+.footer-underline h3 {
+  margin: 0 0 28px;
+  font-size: 20px;
+  color: #000;
+}
+
+.footer-brand-title {
+  letter-spacing: 8px;
+  font-weight: 900;
+}
+
+.footer-underline a {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-links a {
+  display: block;
+  margin-bottom: 18px;
+  color: #555;
+  font-size: 16px;
+}
+
+.footer-claim {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  border: 1px solid #000;
+  padding: 14px 20px;
+  color: #000 !important;
+  font-size: 14px;
+}
+
+.footer-about {
+  max-width: 650px;
+}
+
+.footer-about p {
+  color: #333;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.footer-location {
+  color: #000 !important;
+  margin-top: 26px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.footer-payments {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.footer-payments i {
+  font-size: 38px;
+  color: #000;
+}
+
+.footer-underline-bottom {
+  margin-top: 70px;
+  padding-top: 30px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-underline-bottom p {
+  color: #777;
+  font-size: 13px;
+  margin: 0;
+}
+
+.footer-social a {
+  color: #000;
+  margin-left: 26px;
+  font-size: 27px;
+}
+
+@media (max-width: 900px) {
+  .footer-underline {
+    padding: 60px 24px 32px;
+  }
+
+  .footer-underline-top {
+    flex-direction: column;
+    gap: 45px;
+  }
+
+  .footer-underline-bottom {
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .footer-social a {
+    margin-left: 0;
+    margin-right: 22px;
+  }
+}
+
+
+/* ================= BLOQUE CSS 5: movido desde <style> de accesorios.html ================= */
+/* ================= FOOTER + PAGINACIÓN VISIBLE FINAL ================= */
+
+.collection-page {
+  padding-bottom: 30px !important;
+}
+
+.paginacion-catalogo {
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 28px !important;
+  margin: 70px 0 85px !important;
+  padding: 0 !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+  position: relative !important;
+  z-index: 2 !important;
+  background: #fff !important;
+}
+
+.paginacion-catalogo a {
+  color: #111 !important;
+  text-decoration: none !important;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  line-height: 1 !important;
+}
+
+.paginacion-catalogo .pagina-activa {
+  color: #f0b3b3 !important;
+}
+
+.paginacion-catalogo .pagina-next {
+  width: 58px !important;
+  height: 58px !important;
+  background: #111 !important;
+  color: #fff !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 25px !important;
+}
+
+.paginacion-catalogo .pagina-next:hover {
+  background: #b89b72 !important;
+}
+
+.footer-underline {
+  width: 100vw !important;
+  min-height: 60vh !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  background: #fff !important;
+  color: #000 !important;
+  padding: 80px 80px 35px !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+  position: relative !important;
+  z-index: 1 !important;
+  border-top: none !important;
+}
+
+.footer-underline-top {
+  display: flex !important;
+  justify-content: space-between !important;
+  gap: 120px !important;
+}
+
+.footer-underline h3 {
+  margin: 0 0 28px !important;
+  font-size: 22px !important;
+  color: #000 !important;
+  font-weight: 800 !important;
+}
+
+.footer-brand-title {
+  letter-spacing: 9px !important;
+  font-weight: 900 !important;
+}
+
+.footer-links a {
+  display: block !important;
+  color: #333 !important;
+  text-decoration: none !important;
+  margin-bottom: 20px !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+}
+
+.footer-claim {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-top: 18px !important;
+  border: 1px solid #000 !important;
+  padding: 14px 22px !important;
+  color: #000 !important;
+  text-decoration: none !important;
+  font-size: 15px !important;
+}
+
+.footer-about {
+  max-width: 720px !important;
+}
+
+.footer-about p {
+  color: #222 !important;
+  line-height: 1.7 !important;
+  font-size: 17px !important;
+  margin: 0 0 24px !important;
+}
+
+.footer-location {
+  color: #000 !important;
+  margin-top: 26px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+.footer-payments {
+  display: flex !important;
+  align-items: center !important;
+  gap: 24px !important;
+  margin-top: 28px !important;
+}
+
+.footer-payments i {
+  font-size: 39px !important;
+  color: #000 !important;
+}
+
+.footer-underline-bottom {
+  margin-top: 90px !important;
+  padding-top: 32px !important;
+  border-top: 1px solid #ddd !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+}
+
+.footer-underline-bottom p {
+  color: #777 !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+}
+
+.footer-social a {
+  color: #000 !important;
+  margin-left: 28px !important;
+  font-size: 28px !important;
+  text-decoration: none !important;
+}
+
+@media (max-width: 900px) {
+  .footer-underline {
+    padding: 60px 24px 32px !important;
+  }
+
+  .footer-underline-top {
+    flex-direction: column !important;
+    gap: 45px !important;
+  }
+
+  .footer-underline-bottom {
+    flex-direction: column !important;
+    gap: 24px !important;
+    align-items: flex-start !important;
+  }
+
+  .footer-social a {
+    margin-left: 0 !important;
+    margin-right: 22px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 6: movido desde <style> de accesorios.html ================= */
+/* ================= FIX VISUAL IGUAL AL INDEX ================= */
+
+/* Dropdown más delgado como index */
+.submenu-underline {
+  width: 300px !important;
+  min-width: 300px !important;
+  padding: 18px 0 !important;
+  background: rgba(0,0,0,.82) !important;
+  backdrop-filter: blur(3px) !important;
+  box-shadow: none !important;
+  top: calc(100% + 16px) !important;
+}
+
+.submenu-underline a,
+.submenu-underline a:visited,
+.submenu-underline a:hover,
+.submenu-underline a:active {
+  padding: 14px 28px !important;
+  font-size: 13px !important;
+  line-height: 1.15 !important;
+  letter-spacing: 3px !important;
+  font-weight: 800 !important;
+}
+
+.submenu-underline a:hover {
+  padding-left: 34px !important;
+  background: rgba(255,255,255,.04) !important;
+}
+
+.menu-dropdown::after {
+  height: 20px !important;
+}
+
+/* Footer más delgado igual al index */
+.footer-underline {
+  min-height: auto !important;
+  padding: 55px 60px 32px !important;
+  background: #fff !important;
+}
+
+.footer-underline-top {
+  gap: 90px !important;
+  align-items: flex-start !important;
+}
+
+.footer-brand-title {
+  font-size: 20px !important;
+  letter-spacing: 8px !important;
+  margin-bottom: 28px !important;
+}
+
+.footer-links a {
+  font-size: 16px !important;
+  margin-bottom: 17px !important;
+  color: #333 !important;
+}
+
+.footer-claim {
+  margin-top: 12px !important;
+  padding: 13px 20px !important;
+  font-size: 15px !important;
+}
+
+.footer-about {
+  max-width: 720px !important;
+}
+
+.footer-about h3 {
+  font-size: 22px !important;
+  margin-bottom: 30px !important;
+}
+
+.footer-about p {
+  font-size: 17px !important;
+  line-height: 1.65 !important;
+}
+
+.footer-location {
+  margin-top: 24px !important;
+  margin-bottom: 24px !important;
+}
+
+.footer-payments {
+  margin-top: 20px !important;
+  gap: 22px !important;
+}
+
+.footer-payments i {
+  font-size: 39px !important;
+}
+
+.footer-underline-bottom {
+  margin-top: 60px !important;
+  padding-top: 30px !important;
+}
+
+.footer-social a {
+  font-size: 27px !important;
+  margin-left: 26px !important;
+}
+
+/* Paginación más limpia y centrada antes del footer */
+.paginacion-catalogo {
+  margin: 55px 0 60px !important;
+}
+
+.paginacion-catalogo .pagina-next {
+  width: 54px !important;
+  height: 54px !important;
+}
+
+
+/* ================= BLOQUE CSS 7: movido desde <style> de accesorios.html ================= */
+/* ================= QUITAR NEGRITA EXCESIVA ================= */
+
+.nav-left > a,
+.menu-dropdown > a {
+  font-weight: 600 !important;
+}
+
+.submenu-underline a,
+.submenu-underline a:visited,
+.submenu-underline a:hover,
+.submenu-underline a:active {
+  font-weight: 600 !important;
+}
+
+.card h3 {
+  font-weight: 600 !important;
+}
+
+.footer-brand-title {
+  font-weight: 600 !important;
+}
+
+.footer-underline h3,
+.footer-about h3 {
+  font-weight: 600 !important;
+}
+
+.footer-location {
+  font-weight: 500 !important;
+}
+
+.currency {
+  font-weight: 600 !important;
+}
+
+#contadorProductos {
+  font-weight: 400 !important;
+}
+
+
+/* ================= BLOQUE CSS 8: movido desde <style> de accesorios.html ================= */
+/* RUTAS EXACTAS + PAGINACIÓN */
+.paginacion-catalogo{width:100%!important;display:flex!important;justify-content:center!important;align-items:center!important;gap:28px!important;margin:70px 0 0!important;padding:0!important;background:#fff!important;position:relative!important;z-index:20!important;clear:both!important}
+.paginacion-catalogo a{color:#111!important;text-decoration:none!important;font-size:21px!important;font-weight:400!important;line-height:1!important;font-family:Inter,Arial,sans-serif!important}
+.paginacion-catalogo .pagina-activa{color:#f0b3b3!important}
+.paginacion-catalogo .pagina-next,.paginacion-catalogo .pagina-prev{width:58px!important;height:58px!important;background:#111!important;color:#fff!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:25px!important;transition:.25s ease!important}
+.paginacion-catalogo .pagina-next:hover,.paginacion-catalogo .pagina-prev:hover{background:#b89b72!important}
+.product-img img{object-fit:cover!important}
+
+
+/* ================= BLOQUE CSS 9: movido desde <style> de accesorios.html ================= */
+/* ================= FIX BUSCADOR GLOBAL UNDERLINE ================= */
+#buscadorPanel {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: min(520px, 100vw) !important;
+  height: 100vh !important;
+  background: #fff !important;
+  z-index: 10000000 !important;
+  padding: 35px 25px !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,.2) !important;
+  overflow-y: auto !important;
+  transform: translateX(105%) !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: transform .38s ease, opacity .38s ease, visibility .38s ease !important;
+}
+
+#buscadorPanel.abierto {
+  transform: translateX(0) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+#overlayBuscador {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0,0,0,.35) !important;
+  z-index: 9999999 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: opacity .35s ease, visibility .35s ease !important;
+}
+
+#overlayBuscador.abierto {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+body.buscador-abierto {
+  overflow: hidden !important;
+}
+
+.busqueda-item-global {
+  display: grid;
+  grid-template-columns: 58px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+  color: #222;
+  text-decoration: none;
+}
+
+.busqueda-item-global img {
+  width: 55px;
+  height: 65px;
+  object-fit: contain;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+}
+
+.busqueda-item-global strong {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.busqueda-item-global span {
+  font-size: 13px;
+}
+
+.categoria-link-global {
+  display: inline-block;
+  margin: 6px 8px 8px 0;
+  padding: 9px 12px;
+  background: #111;
+  color: #fff !important;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+  #buscadorPanel {
+    width: 100vw !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 10: movido desde <style> de accesorios.html ================= */
+/* ================= FOOTER RESPONSIVE UNDERLINE ================= */
+@media (max-width: 850px) {
+  footer {
+    padding: 55px 28px 28px !important;
+    min-height: auto !important;
+  }
+
+  footer > div:first-child {
+    flex-direction: column !important;
+    gap: 45px !important;
+  }
+
+  footer > div:last-child {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 22px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 11: movido desde <style> de accesorios.html ================= */
+/* ================= FOOTER REDES LINKS ================= */
+footer a[href*="facebook.com"],
+footer a[href*="instagram.com"],
+footer a[href*="youtube.com"],
+footer a[href*="tiktok.com"] {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+footer a[href*="facebook.com"]:hover,
+footer a[href*="instagram.com"]:hover,
+footer a[href*="youtube.com"]:hover,
+footer a[href*="tiktok.com"]:hover {
+  color: #b89b72 !important;
+}
+
+
+/* ================= BLOQUE CSS 12: movido desde <style> de accesorios.html ================= */
+/* ================= FIX LINKS POPUP SIN CAMBIAR TAMAÑO ================= */
+.popup-social a,
+.newsletter-social a,
+.modal-social a,
+.popup-redes a,
+.social-icons a,
+.social-links a,
+[class*="popup"] a[href*="facebook.com"],
+[class*="popup"] a[href*="instagram.com"],
+[class*="popup"] a[href*="youtube.com"],
+[class*="popup"] a[href*="tiktok.com"] {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+
+.popup-social i,
+.newsletter-social i,
+.modal-social i,
+.popup-redes i,
+.social-icons i,
+.social-links i {
+  pointer-events: none !important;
+}
+
+
+/* ================= BLOQUE CSS 13: movido desde <style> de accesorios.html ================= */
+/* ================= FIX WHATSAPP: OCULTO EN LOADING + ICONO MÁS CHICO ================= */
+.whatsapp-widget {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  right: 22px !important;
+  bottom: 22px !important;
+  transition: opacity .35s ease, visibility .35s ease !important;
+}
+
+body.whatsapp-ready .whatsapp-widget {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* Icono más chico */
+.whatsapp-btn {
+  width: 58px !important;
+  height: 58px !important;
+  font-size: 34px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,.20) !important;
+}
+
+.whatsapp-widget.active .whatsapp-btn::before {
+  font-size: 40px !important;
+}
+
+/* Burbuja ajustada al nuevo tamaño */
+.whatsapp-bubble {
+  right: 72px !important;
+  bottom: 4px !important;
+  width: 175px !important;
+  padding: 12px 16px !important;
+  font-size: 13px !important;
+}
+
+/* Panel ajustado al nuevo botón */
+.whatsapp-panel {
+  bottom: 76px !important;
+}
+
+@media (max-width: 520px) {
+  .whatsapp-btn {
+    width: 54px !important;
+    height: 54px !important;
+    font-size: 31px !important;
+  }
+
+  .whatsapp-panel {
+    bottom: 72px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 14: movido desde <style> de accesorios.html ================= */
+/* ================= FIX WHATSAPP NO TAPA FOOTER / REDES ================= */
+/* Se aplica a páginas internas. Index no fue modificado. */
+.whatsapp-widget {
+  right: 24px !important;
+  bottom: 125px !important;
+  z-index: 9998 !important;
+}
+
+.whatsapp-bubble {
+  right: 82px !important;
+  bottom: 8px !important;
+}
+
+.whatsapp-panel {
+  bottom: 84px !important;
+}
+
+/* Deja espacio visual en footer para que los iconos de redes no queden debajo del flotante */
+.footer-underline,
+.footer-underline-bottom,
+footer {
+  padding-bottom: 105px !important;
+}
+
+@media (max-width: 700px) {
+  .whatsapp-widget {
+    right: 18px !important;
+    bottom: 118px !important;
+  }
+
+  .whatsapp-bubble {
+    display: none !important;
+  }
+
+  .footer-underline,
+  .footer-underline-bottom,
+  footer {
+    padding-bottom: 125px !important;
+  }
+}
+
+
+/* ================= BLOQUE CSS 15: movido desde <style> de accesorios.html ================= */
+.whatsapp-widget {
+    position: fixed;
+    right: 26px;
+    bottom: 26px;
+    z-index: 9999999;
+    font-family: 'Inter', Arial, sans-serif;
+  }
+
+  .whatsapp-bubble {
+    position: absolute;
+    right: 84px;
+    bottom: 8px;
+    width: 190px;
+    background: #f5f7f9;
+    color: #111;
+    padding: 14px 18px;
+    border-radius: 6px;
+    box-shadow: 0 12px 25px rgba(0,0,0,.08);
+    font-size: 14px;
+  }
+
+  .whatsapp-bubble span,
+  .whatsapp-bubble strong {
+    display: block;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .whatsapp-btn {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: none;
+    background: #2dbb4f;
+    color: #fff;
+    font-size: 42px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,.22);
+    transition: transform .25s ease, background .25s ease;
+  }
+
+  .whatsapp-btn:hover {
+    transform: scale(1.05);
+    background: #23a844;
+  }
+
+  .whatsapp-panel {
+    position: absolute;
+    right: 0;
+    bottom: 90px;
+    width: 430px;
+    background: #fff;
+    border-radius: 0 0 14px 14px;
+    overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0,0,0,.18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(18px);
+    pointer-events: none;
+    transition: .28s ease;
+  }
+
+  .whatsapp-widget.active .whatsapp-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .whatsapp-widget.active .whatsapp-bubble {
+    display: none;
+  }
+
+  .whatsapp-widget.active .whatsapp-btn i {
+    display: none;
+  }
+
+  .whatsapp-widget.active .whatsapp-btn::before {
+    content: "×";
+    font-size: 48px;
+    line-height: 1;
+  }
+
+  .whatsapp-header {
+    background: #2dbb4f;
+    color: #fff;
+    padding: 24px 28px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .whatsapp-header i {
+    font-size: 42px;
+  }
+
+  .whatsapp-header h3 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    font-weight: 800;
+  }
+
+  .whatsapp-header p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .whatsapp-body {
+    padding: 22px;
+  }
+
+  .whatsapp-note {
+    margin: 0 0 18px;
+    color: #9aa3ad;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .whatsapp-agent {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #f3f5f7;
+    border-left: 3px solid #2dbb4f;
+    padding: 18px;
+    text-decoration: none;
+    color: #111;
+    transition: transform .25s ease, background .25s ease;
+  }
+
+  .whatsapp-agent:hover {
+    background: #eaf7ee;
+    transform: translateX(3px);
+  }
+
+  .agent-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #5bd878;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+  }
+
+  .whatsapp-agent h4 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #4a4f55;
+  }
+
+  .whatsapp-agent p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #9aa3ad;
+  }
+
+  .agent-small {
+    margin-left: auto;
+    color: #2dbb4f;
+    font-size: 24px;
+  }
+
+  @media (max-width: 520px) {
+    .whatsapp-panel {
+      width: calc(100vw - 32px);
+      right: -10px;
+    }
+
+    .whatsapp-bubble {
+      display: none;
+    }
+  }
+
+
+/* Inline CSS movido desde <i> en accesorios.html. */
+.u-accesorios-style-001 {
+  cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <a> en accesorios.html. */
+.u-accesorios-style-002 {
+  position:relative;
+}
+
+
+/* Inline CSS movido desde <span> en accesorios.html. */
+.u-accesorios-style-003 {
+  position:absolute; top:-10px; right:-12px; background:#b89b72; color:#fff; font-size:11px; padding:3px 6px; border-radius:50%;
+}
+
+
+/* Inline CSS movido desde <a> en accesorios.html. */
+.u-accesorios-style-004 {
+  text-decoration:none; color:inherit;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-005 {
+  display:flex; align-items:center; background:#eee; border-radius:35px; padding:14px 18px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <input> en accesorios.html. */
+.u-accesorios-style-006 {
+  flex:1; border:none; background:transparent; outline:none; font-size:18px; text-transform:uppercase;
+}
+
+
+/* Inline CSS movido desde <button> en accesorios.html. */
+.u-accesorios-style-007 {
+  border:none; background:transparent; font-size:24px; cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <i> en accesorios.html. */
+.u-accesorios-style-008 {
+  font-size:20px; margin-left:15px;
+}
+
+
+/* Inline CSS movido desde <h4> en accesorios.html. */
+.u-accesorios-style-009 {
+  font-size:13px; margin-bottom:12px;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-010 {
+  border-top:1px solid #ddd; padding-top:15px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-011 {
+  border-top:1px solid #ddd;
+}
+
+
+/* Inline CSS movido desde <footer> en accesorios.html. */
+.u-accesorios-style-012 {
+  width:100vw; min-height:60vh; box-sizing:border-box; display:flex; flex-direction:column; justify-content:space-between; margin-left:calc(50% - 50vw); margin-top:auto; background:#fff; color:#000; padding:80px 80px 35px; font-family:'Inter', sans-serif;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-013 {
+  display:flex; justify-content:space-between; gap:120px;
+}
+
+
+/* Inline CSS movido desde <h3> en accesorios.html. */
+.u-accesorios-style-014 {
+  letter-spacing:6px; margin-bottom:30px;
+}
+
+
+/* Inline CSS movido desde <a> en accesorios.html. */
+.u-accesorios-style-015 {
+  display:block; color:#555; text-decoration:none; margin-bottom:18px;
+}
+
+
+/* Inline CSS movido desde <a> en accesorios.html. */
+.u-accesorios-style-016 {
+  display:inline-block; margin-top:15px; border:1px solid #000; padding:12px 18px; color:#000; text-decoration:none; font-size:14px;
+}
+
+
+/* Inline CSS movido desde <i> en accesorios.html. */
+.u-accesorios-style-017 {
+  margin-right:10px;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-018 {
+  max-width:650px;
+}
+
+
+/* Inline CSS movido desde <h3> en accesorios.html. */
+.u-accesorios-style-019 {
+  margin-bottom:25px;
+}
+
+
+/* Inline CSS movido desde <p> en accesorios.html. */
+.u-accesorios-style-020 {
+  color:#444; line-height:1.7; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <p> en accesorios.html. */
+.u-accesorios-style-021 {
+  color:#000; margin-top:25px; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-022 {
+  margin-top:25px;
+}
+
+
+/* Inline CSS movido desde <i> en accesorios.html. */
+.u-accesorios-style-023 {
+  font-size:34px; margin-right:15px; color:#000;
+}
+
+
+/* Inline CSS movido desde <i> en accesorios.html. */
+.u-accesorios-style-024 {
+  font-size:34px; color:#000;
+}
+
+
+/* Inline CSS movido desde <div> en accesorios.html. */
+.u-accesorios-style-025 {
+  margin-top:70px; padding-top:30px; border-top:1px solid #ddd; display:flex; justify-content:space-between; align-items:center;
+}
+
+
+/* Inline CSS movido desde <p> en accesorios.html. */
+.u-accesorios-style-026 {
+  color:#777; font-size:13px;
+}
+
+
+/* Inline CSS movido desde <a> en accesorios.html. */
+.u-accesorios-style-027 {
+  color:#000; margin-left:22px; font-size:22px;
+}
+

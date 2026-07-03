@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favoritos — UNDERLINE</title>
+  <link rel="icon" href="images/logotipo1.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/favoritos.css">
+<link data-under="adaptive-nav-css" href="css/underline-responsive-nav.css" rel="stylesheet"/>
+</head>
+<body class="ul-has-adaptive-header">
+
+  <header class="header-solid underline-adaptive-header" data-under-nav="adaptive">
+  <div class="ul-desktop-header">
+    <a class="ul-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <nav class="nav-left ul-desktop-nav" aria-label="Navegación principal">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Colecciones <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </div>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Nosotros <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </div>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+    <div class="nav-right ul-desktop-icons" aria-label="Acciones de tienda">
+      <a href="favoritos.html" aria-label="Favoritos"><i class="fa-regular fa-heart"></i></a>
+      <div class="currency-box ul-currency-box">
+  <button class="currency ul-currency-toggle" id="btnMoneda" type="button" aria-label="Cambiar moneda">
+    <img alt="PEN" id="flagActual" src="https://flagcdn.com/w40/pe.png"/>
+    <span id="monedaActual">PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="currency-menu ul-currency-menu" id="menuMoneda">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <button class="ul-icon-button" id="abrirBuscador" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a href="usuario.html" aria-label="Mi cuenta"><i class="fa-regular fa-user"></i></a>
+      <a class="ul-cart-link" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span id="contadorCarrito">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-header" aria-label="Cabecera móvil">
+    <button class="ul-mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <a class="ul-mobile-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <div class="ul-mobile-actions">
+      <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-panel" id="ulMobilePanel" aria-hidden="true">
+    <div class="ul-mobile-panel-top">
+      <button class="ul-mobile-close" type="button" aria-label="Cerrar menú"><span></span><span></span></button>
+      <a class="ul-mobile-brand panel-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+      <div class="ul-mobile-actions">
+        <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+        <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+      </div>
+    </div>
+
+    <nav class="ul-mobile-menu" aria-label="Menú móvil">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <details>
+        <summary>Colecciones <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </details>
+      <details>
+        <summary>Nosotros <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </details>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+
+    <a class="ul-mobile-login" href="usuario.html"><i class="fa-regular fa-user"></i><span>Iniciar sesión</span></a>
+  </div>
+</header>
+
+  <main class="favorites-page">
+    <section class="favorites-intro">
+      <div>
+        <p class="favorites-kicker">TU SELECCIÓN</p>
+        <h1>FAVORITOS</h1>
+        <p class="favorites-description">Guarda tus piezas favoritas y vuelve a ellas cuando quieras.</p>
+      </div>
+
+      <div class="favorites-top-actions">
+        <a href="todos-los-productos.html" class="fav-btn fav-btn-outline">SEGUIR COMPRANDO <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="index.html#colecciones" class="fav-btn fav-btn-dark">VER COLECCIONES <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="favoritesToolbar" class="favorites-toolbar is-hidden">
+      <div class="toolbar-count"><span id="favoritesCount">0</span> PRODUCTOS GUARDADOS</div>
+      <button id="clearFavorites" class="toolbar-btn" type="button">VACIAR FAVORITOS</button>
+    </section>
+
+    <section id="favoritesContent" class="favorites-content is-hidden">
+      <div id="favoritesGrid" class="favorites-grid"></div>
+    </section>
+
+    <section id="favoritesEmpty" class="favorites-empty">
+      <div class="empty-heart" aria-hidden="true"><i class="fa-regular fa-heart"></i></div>
+      <h2>Tu lista aún está vacía</h2>
+      <p>Explora la tienda y guarda las prendas que más te representen.</p>
+      <div class="empty-actions">
+        <a href="todos-los-productos.html" class="fav-btn fav-btn-dark">VER TIENDA</a>
+        <a href="index.html" class="fav-btn fav-btn-outline">IR AL INICIO</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fav-footer">
+    <div class="fav-footer-inner">
+      <div class="fav-footer-top">
+        <div class="footer-brand-block">
+          <h3>UNDERLINE</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Tienda Online</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="condiciones-envio.html">Condiciones de Envío</a></li>
+            <li><a href="usuario.html">Mi Cuenta</a></li>
+            <li><a href="preguntas-frecuentes.html">Preguntas Frecuentes</a></li>
+          </ul>
+          <a href="libro-reclamaciones.html" class="claim-book-btn">
+            <i class="fa-solid fa-book"></i>
+            Libro de Reclamaciones
+          </a>
+        </div>
+
+        <div class="footer-about-block">
+          <h4>¿Quiénes somos?</h4>
+          <p>Somos una marca peruana de streetwear premium. Diseñamos prendas exclusivas con identidad urbana, producidas en edición limitada.</p>
+          <p class="footer-location"><i class="fa-solid fa-location-dot"></i> Miraflores, Lima, Perú</p>
+          <div class="footer-payments">
+            <i class="fa-brands fa-cc-visa"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-cc-amex"></i>
+            <i class="fa-brands fa-cc-paypal"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="fav-footer-bottom">
+        <p>© 2026 UNDERLINE</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="whatsapp-help-box">¿Necesitas ayuda?<br>Chatea con nosotros</div>
+  <a href="#" class="whatsapp-floating" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div id="favoritesToast" class="favorites-toast"></div>
+  <script src="js/favoritos.js"></script>
+<script data-under="adaptive-nav-js" src="js/underline-responsive-nav.js"></script>
+</body>
+</html>

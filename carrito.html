@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Carrito — UNDERLINE</title>
+<link href="css/styles.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="images/logotipo1.ico" rel="icon" type="image/x-icon"/>
+
+
+
+  <link data-under="responsive-flex-grid" href="css/responsive-layout.css" rel="stylesheet"/>
+  <link data-under="page-css-external" href="css/carrito.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/underline-pro.css?v=sin-filtros-final">
+<link data-under="adaptive-nav-css" href="css/underline-responsive-nav.css" rel="stylesheet"/>
+</head>
+<body class="ul-has-adaptive-header">
+
+
+<header class="header-solid underline-adaptive-header" data-under-nav="adaptive">
+  <div class="ul-desktop-header">
+    <a class="ul-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <nav class="nav-left ul-desktop-nav" aria-label="Navegación principal">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Colecciones <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </div>
+      <div class="menu-dropdown">
+        <a class="dropdown-toggle" href="javascript:void(0)">Nosotros <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="submenu-underline">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </div>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+    <div class="nav-right ul-desktop-icons" aria-label="Acciones de tienda">
+      <a href="favoritos.html" aria-label="Favoritos"><i class="fa-regular fa-heart"></i></a>
+      <div class="currency-box ul-currency-box">
+  <button class="currency ul-currency-toggle" id="btnMoneda" type="button" aria-label="Cambiar moneda">
+    <img alt="PEN" id="flagActual" src="https://flagcdn.com/w40/pe.png"/>
+    <span id="monedaActual">PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="currency-menu ul-currency-menu" id="menuMoneda">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <button class="ul-icon-button" id="abrirBuscador" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a href="usuario.html" aria-label="Mi cuenta"><i class="fa-regular fa-user"></i></a>
+      <a class="ul-cart-link" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span id="contadorCarrito">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-header" aria-label="Cabecera móvil">
+    <button class="ul-mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <a class="ul-mobile-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+    <div class="ul-mobile-actions">
+      <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+      <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+    </div>
+  </div>
+
+  <div class="ul-mobile-panel" id="ulMobilePanel" aria-hidden="true">
+    <div class="ul-mobile-panel-top">
+      <button class="ul-mobile-close" type="button" aria-label="Cerrar menú"><span></span><span></span></button>
+      <a class="ul-mobile-brand panel-brand" href="index.html" aria-label="UNDERLINE inicio"><img class="ul-brand-img logo-img" src="images/logo.png" alt="UNDERLINE"/></a>
+      <div class="ul-mobile-actions">
+        <button class="ul-mobile-search" type="button" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      
+<div class="ul-mobile-currency-box" aria-label="Cambio de moneda móvil">
+  <button class="ul-mobile-currency-toggle ul-currency-toggle" type="button" aria-label="Cambiar moneda">
+    <img class="ul-currency-flag" alt="PEN" src="https://flagcdn.com/w40/pe.png"/>
+    <span>PEN</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+  <div class="ul-mobile-currency-menu ul-currency-menu">
+    <a data-country="PEN" data-flag="https://flagcdn.com/w40/pe.png" data-rate="1" data-symbol="S/." href="#"><img alt="Perú" src="https://flagcdn.com/w40/pe.png"/> Perú</a>
+    <a data-country="ARS" data-flag="https://flagcdn.com/w40/ar.png" data-rate="370" data-symbol="$" href="#"><img alt="Argentina" src="https://flagcdn.com/w40/ar.png"/> Argentina</a>
+    <a data-country="AUD" data-flag="https://flagcdn.com/w40/au.png" data-rate="0.42" data-symbol="A$" href="#"><img alt="Australia" src="https://flagcdn.com/w40/au.png"/> Australia</a>
+    <a data-country="BOB" data-flag="https://flagcdn.com/w40/bo.png" data-rate="1.85" data-symbol="Bs." href="#"><img alt="Bolivia" src="https://flagcdn.com/w40/bo.png"/> Bolivia</a>
+    <a data-country="BRL" data-flag="https://flagcdn.com/w40/br.png" data-rate="1.45" data-symbol="R$" href="#"><img alt="Brasil" src="https://flagcdn.com/w40/br.png"/> Brasil</a>
+    <a data-country="CAD" data-flag="https://flagcdn.com/w40/ca.png" data-rate="0.38" data-symbol="C$" href="#"><img alt="Canadá" src="https://flagcdn.com/w40/ca.png"/> Canadá</a>
+    <a data-country="CLP" data-flag="https://flagcdn.com/w40/cl.png" data-rate="250" data-symbol="$" href="#"><img alt="Chile" src="https://flagcdn.com/w40/cl.png"/> Chile</a>
+    <a data-country="COP" data-flag="https://flagcdn.com/w40/co.png" data-rate="1050" data-symbol="$" href="#"><img alt="Colombia" src="https://flagcdn.com/w40/co.png"/> Colombia</a>
+    <a data-country="KRW" data-flag="https://flagcdn.com/w40/kr.png" data-rate="380" data-symbol="₩" href="#"><img alt="Corea del Sur" src="https://flagcdn.com/w40/kr.png"/> Corea del Sur</a>
+  </div>
+</div>
+        <a class="ul-mobile-cart" href="carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i><span class="ul-mobile-cart-count">0</span></a>
+      </div>
+    </div>
+
+    <nav class="ul-mobile-menu" aria-label="Menú móvil">
+      <a href="todos-los-productos.html">Ver todo</a>
+      <details>
+        <summary>Colecciones <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="most-wanted.html">MOST WANTED</a>
+<a href="rose-void.html">ROSE VOID</a>
+<a href="frameless-ii.html">FRAMELESS II</a>
+<a href="frameless.html">FRAMELESS</a>
+<a href="core-system.html">CORE SYSTEM</a>
+<a href="midnight-signal.html">MIDNIGHT SIGNAL</a>
+<a href="underline-essentials.html">UNDERLINE ESSENTIALS</a>
+        </div>
+      </details>
+      <details>
+        <summary>Nosotros <span>→</span></summary>
+        <div class="ul-mobile-submenu">
+          <a href="nosotros.html">SOBRE UNDERLINE</a>
+<a href="preguntas-frecuentes.html">PREGUNTAS FRECUENTES</a>
+<a href="libro-reclamaciones.html">LIBRO DE RECLAMACIONES</a>
+        </div>
+      </details>
+      <a href="nosotros.html#contacto">Contacto</a>
+      <a href="todos-los-productos.html">SALE</a>
+    </nav>
+
+    <a class="ul-mobile-login" href="usuario.html"><i class="fa-regular fa-user"></i><span>Iniciar sesión</span></a>
+  </div>
+</header>
+<main class="cart-page">
+<div class="cart-title-row">
+<h1 class="cart-title">Carrito</h1>
+<p class="cart-count-text" id="cartCountText">0 productos</p>
+</div>
+<section class="empty-cart" id="emptyCart">
+<h2>Tu carrito está vacío</h2>
+<p>Agrega tus prendas favoritas de UNDERLINE y vuelve aquí para finalizar tu compra.</p>
+<a class="checkout-btn u-carrito-style-002" href="index.html">Seguir comprando</a>
+</section>
+<section class="cart-layout" id="cartLayout">
+<div class="cart-list" id="cartList"></div>
+<aside class="cart-summary">
+<h2 class="summary-title">Resumen</h2>
+<div class="summary-row">
+<span>Productos</span>
+<strong id="summaryItems">0</strong>
+</div>
+<div class="summary-row">
+<span>Subtotal</span>
+<strong class="money" data-pen="0" id="summarySubtotal">S/. 0.00</strong>
+</div>
+<div class="summary-row">
+<span>Envío</span>
+<strong id="summaryShipping">Se calcula al pagar</strong>
+</div>
+<div class="summary-row total">
+<span>Total</span>
+<strong class="money" data-pen="0" id="summaryTotal">S/. 0.00</strong>
+</div>
+<p class="summary-note">
+        Los gastos de envío se calculan en la pantalla de pagos. Verifica tu talla antes de continuar.
+      </p>
+<button class="checkout-btn" id="btnCheckout" type="button">Finalizar compra</button>
+<a class="continue-btn" href="index.html">Seguir comprando</a>
+<button class="clear-btn" id="btnVaciar" type="button">Vaciar carrito</button>
+</aside>
+</section>
+</main>
+<section class="recommend-section-under">
+<h2 class="recommend-title-under">También te puede interesar</h2>
+<div class="recommend-grid-under" id="recommendGrid"></div>
+</section>
+<footer class="underline-footer">
+<div class="footer-main-under">
+<div class="footer-links-under">
+<h3>UNDERLINE</h3>
+<a href="index.html#productos">Tienda Online</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="#">Contacto</a>
+<a href="#">Condiciones de Envío</a>
+<a href="usuario.html">Mi Cuenta</a>
+<a href="#">Preguntas Frecuentes</a>
+<a class="footer-claims-under" href="libro-reclamaciones.html">
+<i class="fa-solid fa-book u-carrito-style-003"></i>
+        Libro de Reclamaciones
+      </a>
+</div>
+<div class="footer-about-under">
+<h3>¿Quiénes somos?</h3>
+<p>
+        Somos una marca peruana de streetwear premium. Diseñamos prendas exclusivas
+        con identidad urbana, producidas en edición limitada.
+      </p>
+<p class="footer-location-under">
+<i class="fa-solid fa-location-dot"></i>
+        Miraflores, Lima, Perú
+      </p>
+<div class="footer-payments-under">
+<i class="fa-brands fa-cc-visa"></i>
+<i class="fa-brands fa-cc-mastercard"></i>
+<i class="fa-brands fa-cc-amex"></i>
+<i class="fa-brands fa-cc-paypal"></i>
+</div>
+</div>
+</div>
+<div class="footer-bottom-under">
+<p>© 2026 UNDERLINE</p>
+<div class="footer-social-under">
+<a aria-label="Facebook" href="https://www.facebook.com/share/1HvULdpUGs/" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-facebook"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/underlinepe?igsh=MTc2enZiMXA4bjhhdQ==" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a aria-label="YouTube" href="https://youtube.com/@underlinepe?si=-djLfai0JESEORL5" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+</a>
+<a aria-label="TikTok" href="https://www.tiktok.com/@underline.pe?_r=1&amp;_t=ZS-96dnWsqaedL" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-tiktok"></i>
+</a>
+</div>
+</div>
+</footer>
+<div class="toast-cart" id="toastCart">Carrito actualizado</div>
+<script>
+/* ================= PRODUCTOS PARA RECOMENDADOS ================= */
+const productosRecomendados = [
+  { id:"baggy-denim-01", nombre:"BAGGY DENIM 01", precio:169.90, imagen:"images/Underline/Baggy Arena - Frontal.png", tallas:["28","30","32","34"] },
+  { id:"wide-pants-02", nombre:"WIDE PANTS 02", precio:169.90, imagen:"images/Underline/Baggy AZUL 1 - FRONTAL.png", tallas:["28","30","32","34"] },
+  { id:"cargo-baggy-03", nombre:"CARGO BAGGY 03", precio:169.90, imagen:"images/Underline/Baggy Azul Oscuro - Frontal.png", tallas:["28","30","32","34"] },
+  { id:"washed-denim-04", nombre:"WASHED DENIM 04", precio:169.90, imagen:"images/Underline/Baggy Denim Negro - Frontal.png", tallas:["28","30","32","34"] },
+  { id:"void-tee-01", nombre:"VOID TEE 01", precio:99.90, imagen:"images/Underline/Basico Arena Polo - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"gothic-tee-03", nombre:"GOTHIC TEE 03", precio:99.90, imagen:"images/Underline/Basico Negro Polo - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"utility-shirt-01", nombre:"UTILITY SHIRT 01", precio:129.90, imagen:"images/Underline/Camisa 1 - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"clean-shirt-02", nombre:"CLEAN SHIRT 02", precio:129.90, imagen:"images/Underline/Camisa 2 - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"track-jacket-01", nombre:"TRACK JACKET 01", precio:219.90, imagen:"images/Underline/Casaca Blanca - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"varsity-jacket-06", nombre:"VARSITY JACKET 06", precio:219.90, imagen:"images/Underline/UNDERLINE_11_FRONT.png", tallas:["S","M","L","XL"] },
+  { id:"void-hoodie-01", nombre:"VOID HOODIE 01", precio:159.90, imagen:"images/Underline/Hoddie Basica Arena - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"core-short-16", nombre:"CORE SHORT 16", precio:89.90, imagen:"images/Underline/Shorts 7 - Frontal.png", tallas:["28","30","32","34"] },
+  { id:"beanie-05", nombre:"BEANIE 05", precio:59.90, imagen:"images/Underline/UNDERLINE_10.png", tallas:["ÚNICA"] },
+  { id:"socks-02", nombre:"SOCKS 02", precio:59.90, imagen:"images/Underline/UNDERLINE_07_SINGLE.png", tallas:["ÚNICA"] }
+,
+  { id:"motor-tee-02", nombre:"MOTOR TEE 02", precio:99.90, imagen:"images/Underline/Basico Azul Polo - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"racing-tee-04", nombre:"RACING TEE 04", precio:99.90, imagen:"images/Underline/Basico Plomo Polo - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"utility-tee-05", nombre:"UTILITY TEE 05", precio:99.90, imagen:"images/Underline/Basico White Polo - Frontal.png", tallas:["S","M","L","XL"] },
+  { id:"void-hoodie-06", nombre:"VOID HOODIE 06", precio:159.90, imagen:"images/Underline/UNDERLINE 27.png", tallas:["S","M","L","XL"] },
+  { id:"washed-denim-09", nombre:"WASHED DENIM 09", precio:169.90, imagen:"images/Underline/UNDERLINE 25.png", tallas:["28","30","32","34"] },
+  { id:"void-baggy-10", nombre:"VOID BAGGY 10", precio:169.90, imagen:"images/Underline/UNDERLINE 26.png", tallas:["28","30","32","34"] }];
+
+/* ================= CONFIG ================= */
+const STORAGE_CART = "carrito";
+const STORAGE_CURRENCY = "underline_currency";
+
+const currencyOptions = {
+  PEN: { country: "PEN", rate: 1, symbol: "S/.", flag: "https://flagcdn.com/w40/pe.png" },
+  ARS: { country: "ARS", rate: 370, symbol: "$", flag: "https://flagcdn.com/w40/ar.png" },
+  AUD: { country: "AUD", rate: 0.42, symbol: "A$", flag: "https://flagcdn.com/w40/au.png" },
+  BOB: { country: "BOB", rate: 1.85, symbol: "Bs.", flag: "https://flagcdn.com/w40/bo.png" },
+  BRL: { country: "BRL", rate: 1.45, symbol: "R$", flag: "https://flagcdn.com/w40/br.png" },
+  CAD: { country: "CAD", rate: 0.38, symbol: "C$", flag: "https://flagcdn.com/w40/ca.png" },
+  CLP: { country: "CLP", rate: 250, symbol: "$", flag: "https://flagcdn.com/w40/cl.png" },
+  COP: { country: "COP", rate: 1050, symbol: "$", flag: "https://flagcdn.com/w40/co.png" },
+  KRW: { country: "KRW", rate: 380, symbol: "₩", flag: "https://flagcdn.com/w40/kr.png" }
+};
+
+let carrito = normalizarCarrito(JSON.parse(localStorage.getItem(STORAGE_CART)) || []);
+let monedaActual = JSON.parse(localStorage.getItem(STORAGE_CURRENCY)) || currencyOptions.PEN;
+
+/* ================= ELEMENTOS ================= */
+const cartList = document.getElementById("cartList");
+const cartLayout = document.getElementById("cartLayout");
+const emptyCart = document.getElementById("emptyCart");
+const cartCountText = document.getElementById("cartCountText");
+const summaryItems = document.getElementById("summaryItems");
+const summarySubtotal = document.getElementById("summarySubtotal");
+const summaryTotal = document.getElementById("summaryTotal");
+const contadorCarrito = document.getElementById("contadorCarrito");
+const btnVaciar = document.getElementById("btnVaciar");
+const btnCheckout = document.getElementById("btnCheckout");
+const toastCart = document.getElementById("toastCart");
+const btnMoneda = document.getElementById("btnMoneda");
+const menuMoneda = document.getElementById("menuMoneda");
+const recommendGrid = document.getElementById("recommendGrid");
+
+/* ================= UTILIDADES ================= */
+function normalizarCarrito(items) {
+  return items
+    .filter(item => item && (item.nombre || item.name) && (item.precio || item.price))
+    .map((item, index) => ({
+      id: item.id || crearSlug(item.nombre || item.name) || "producto-" + index,
+      nombre: item.nombre || item.name,
+      precio: Number(item.precio || item.price || 0),
+      imagen: item.imagen || item.image || item.img || "images/polo_negro_urban.png",
+      talla: item.talla || item.size || "ÚNICA",
+      cantidad: Math.max(1, Number(item.cantidad || item.quantity || 1))
+    }));
+}
+
+function crearSlug(texto) {
+  return String(texto || "")
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
+function guardarCarrito() {
+  localStorage.setItem(STORAGE_CART, JSON.stringify(carrito));
+}
+
+function contarProductos() {
+  return carrito.reduce((total, item) => total + item.cantidad, 0);
+}
+
+function calcularSubtotalPEN() {
+  return carrito.reduce((total, item) => total + (item.precio * item.cantidad), 0);
+}
+
+function formatoMoneda(valorPEN) {
+  const valor = Number(valorPEN || 0) * Number(monedaActual.rate || 1);
+
+  if (monedaActual.country === "PEN") {
+    return `${monedaActual.symbol} ${valor.toFixed(2)}`;
+  }
+
+  return `${monedaActual.symbol} ${valor.toLocaleString("es-PE", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  })}`;
+}
+
+function mostrarToast(texto) {
+  toastCart.textContent = texto;
+  toastCart.classList.add("show");
+
+  setTimeout(() => {
+    toastCart.classList.remove("show");
+  }, 1200);
+}
+
+function actualizarBotonMoneda() {
+  btnMoneda.innerHTML = `
+    <img src="${monedaActual.flag}" id="flagActual" alt="${monedaActual.country}">
+    ${monedaActual.country}
+    <i class="fa-solid fa-chevron-down"></i>
+  `;
+}
+
+function aplicarMoneda() {
+  document.querySelectorAll(".money").forEach(el => {
+    const basePEN = Number(el.dataset.pen || 0);
+    el.textContent = formatoMoneda(basePEN);
+  });
+
+  actualizarBotonMoneda();
+}
+
+/* ================= RENDER CARRITO ================= */
+function renderCarrito() {
+  guardarCarrito();
+
+  const cantidadTotal = contarProductos();
+  const subtotalPEN = calcularSubtotalPEN();
+
+  contadorCarrito.textContent = cantidadTotal;
+  cartCountText.textContent = `${cantidadTotal} ${cantidadTotal === 1 ? "producto" : "productos"}`;
+  summaryItems.textContent = cantidadTotal;
+  summarySubtotal.dataset.pen = subtotalPEN;
+  summaryTotal.dataset.pen = subtotalPEN;
+
+  if (carrito.length === 0) {
+    cartLayout.style.display = "none";
+    emptyCart.style.display = "block";
+    aplicarMoneda();
+    return;
+  }
+
+  cartLayout.style.display = "grid";
+  emptyCart.style.display = "none";
+
+  cartList.innerHTML = carrito.map((item, index) => {
+    const linkProducto = `producto.html?id=${encodeURIComponent(item.id)}`;
+    const subtotalItem = item.precio * item.cantidad;
+
+    return `
+      <article class="cart-item">
+        <a href="${linkProducto}" class="cart-img-link" aria-label="Ver ${item.nombre}">
+          <img src="${item.imagen}" alt="${item.nombre}" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';">
+        </a>
+
+        <div class="cart-info">
+          <a href="${linkProducto}">
+            <h3>${item.nombre}</h3>
+          </a>
+
+          <p class="cart-meta">
+            <span>Talla: ${item.talla}</span>
+            <span>Precio unitario: <span class="money" data-pen="${item.precio}">${formatoMoneda(item.precio)}</span></span>
+          </p>
+
+          <div class="cart-actions">
+            <div class="qty-box" aria-label="Cantidad">
+              <button class="qty-btn" type="button" data-action="minus" data-index="${index}">−</button>
+              <span class="qty-number">${item.cantidad}</span>
+              <button class="qty-btn" type="button" data-action="plus" data-index="${index}">+</button>
+            </div>
+
+            <button class="remove-btn" type="button" data-action="remove" data-index="${index}">
+              Eliminar
+            </button>
+          </div>
+        </div>
+
+        <div class="cart-price-box">
+          <p class="cart-unit-price">Subtotal</p>
+          <p class="cart-subtotal-item money" data-pen="${subtotalItem}">
+            ${formatoMoneda(subtotalItem)}
+          </p>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  aplicarMoneda();
+}
+
+/* ================= RECOMENDADOS ================= */
+function mezclarArray(array) {
+  return [...array].sort(() => Math.random() - 0.5);
+}
+
+function renderRecomendados() {
+  const idsEnCarrito = carrito.map(item => item.id);
+  const todosConImagen = productosRecomendados.filter(p => p && p.imagen);
+
+  let seleccionados = mezclarArray(
+    todosConImagen.filter(p => !idsEnCarrito.includes(p.id))
+  ).slice(0, 4);
+
+  if (seleccionados.length < 4) {
+    const usados = seleccionados.map(p => p.id);
+    const extras = mezclarArray(
+      todosConImagen.filter(p => !usados.includes(p.id))
+    ).slice(0, 4 - seleccionados.length);
+
+    seleccionados = seleccionados.concat(extras);
+  }
+
+  /* ÚLTIMO SEGURO:
+     Si por alguna razón aún falta, rellena repitiendo productos existentes.
+     Así nunca se queda en 3 cards. */
+  let i = 0;
+  while (seleccionados.length < 4 && todosConImagen.length > 0) {
+    seleccionados.push(todosConImagen[i % todosConImagen.length]);
+    i++;
+  }
+
+  recommendGrid.innerHTML = seleccionados.map((producto, index) => {
+    return `
+      <article class="recommend-card-under" data-rec-card="${index}">
+        <div class="recommend-img-wrap">
+          <a href="producto.html?id=${encodeURIComponent(producto.id)}" aria-label="Ver ${producto.nombre}">
+            <img
+              src="${producto.imagen}"
+              alt="${producto.nombre}"
+              onerror="this.onerror=null; this.src='images/polo_negro_urban.png';"
+            >
+          </a>
+
+          <button class="recommend-cart-btn" type="button" data-add-rec="${producto.id}">
+            Agregar al carrito
+          </button>
+        </div>
+
+        <a href="producto.html?id=${encodeURIComponent(producto.id)}">
+          <h3>${producto.nombre}</h3>
+          <p class="recommend-price money" data-pen="${producto.precio}">${formatoMoneda(producto.precio)}</p>
+        </a>
+      </article>
+    `;
+  }).join("");
+
+  aplicarMoneda();
+}
+
+recommendGrid.addEventListener("click", (e) => {
+  const boton = e.target.closest("[data-add-rec]");
+  if (!boton) return;
+
+  e.preventDefault();
+  e.stopPropagation();
+
+  const id = boton.dataset.addRec;
+  const producto = productosRecomendados.find(p => p.id === id);
+
+  if (!producto) return;
+
+  const tallaDefault = producto.tallas && producto.tallas.length ? producto.tallas[0] : "ÚNICA";
+
+  const existente = carrito.find(item => item.id === producto.id && item.talla === tallaDefault);
+
+  if (existente) {
+    existente.cantidad++;
+  } else {
+    carrito.push({
+      id: producto.id,
+      nombre: producto.nombre,
+      precio: producto.precio,
+      imagen: producto.imagen,
+      talla: tallaDefault,
+      cantidad: 1
+    });
+  }
+
+  boton.textContent = "Agregado";
+  setTimeout(() => {
+    boton.textContent = "Agregar al carrito";
+  }, 1100);
+
+  mostrarToast("Producto agregado");
+  renderCarrito();
+  renderRecomendados();
+});
+
+/* ================= EVENTOS CARRITO ================= */
+cartList.addEventListener("click", (e) => {
+  const boton = e.target.closest("[data-action]");
+  if (!boton) return;
+
+  const index = Number(boton.dataset.index);
+  const action = boton.dataset.action;
+
+  if (!carrito[index]) return;
+
+  if (action === "plus") {
+    carrito[index].cantidad++;
+    mostrarToast("Cantidad actualizada");
+  }
+
+  if (action === "minus") {
+    carrito[index].cantidad--;
+
+    if (carrito[index].cantidad <= 0) {
+      carrito.splice(index, 1);
+      mostrarToast("Producto eliminado");
+    } else {
+      mostrarToast("Cantidad actualizada");
+    }
+  }
+
+  if (action === "remove") {
+    carrito.splice(index, 1);
+    mostrarToast("Producto eliminado");
+  }
+
+  renderCarrito();
+  renderRecomendados();
+});
+
+btnVaciar.addEventListener("click", () => {
+  if (carrito.length === 0) {
+    mostrarToast("Tu carrito ya está vacío");
+    return;
+  }
+
+  /* Sin confirmación nativa: se limpia directo y se muestra notificación propia. */
+  carrito = [];
+  mostrarToast("Carrito vacío");
+  renderCarrito();
+  renderRecomendados();
+});
+
+btnCheckout.addEventListener("click", () => {
+  if (carrito.length === 0) {
+    mostrarToast("Tu carrito está vacío");
+    return;
+  }
+
+  /* ================= CONEXIÓN CHECKOUT - FINALIZAR COMPRA =================
+     Enviamos todo el carrito al checkout para mostrar el resumen del pedido.
+     ================================================== */
+  localStorage.setItem("checkout", JSON.stringify(carrito));
+  window.location.href = "checkout.html";
+});
+/* ================= MONEDA ================= */
+btnMoneda.addEventListener("click", (e) => {
+  e.stopPropagation();
+  menuMoneda.classList.toggle("active");
+});
+
+menuMoneda.querySelectorAll("a").forEach(op => {
+  op.addEventListener("click", (e) => {
+    e.preventDefault();
+
+    monedaActual = {
+      country: op.dataset.country,
+      rate: Number(op.dataset.rate),
+      symbol: op.dataset.symbol,
+      flag: op.dataset.flag
+    };
+
+    localStorage.setItem(STORAGE_CURRENCY, JSON.stringify(monedaActual));
+    menuMoneda.classList.remove("active");
+    aplicarMoneda();
+  });
+});
+
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".currency-box")) {
+    menuMoneda.classList.remove("active");
+  }
+
+  if (!e.target.closest(".menu-dropdown")) {
+    document.querySelectorAll(".menu-dropdown").forEach(menu => menu.classList.remove("active"));
+  }
+});
+
+document.querySelectorAll(".menu-dropdown > a").forEach(link => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const menu = link.parentElement;
+
+    document.querySelectorAll(".menu-dropdown").forEach(item => {
+      if (item !== menu) item.classList.remove("active");
+    });
+
+    menu.classList.toggle("active");
+  });
+});
+
+/* ================= INICIO ================= */
+actualizarBotonMoneda();
+renderCarrito();
+renderRecomendados();
+</script>
+  <script src="js/underline-pro.js?v=sin-filtros-final"></script>
+<script data-under="adaptive-nav-js" src="js/underline-responsive-nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Checkout — UNDERLINE</title>
+
+  <link rel="icon" type="image/x-icon" href="images/logotipo1.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/underline-pro.css?v=sin-filtros-final">
+</head>
+
+<body>
+
+  <header class="checkout-header">
+    <a href="index.html" class="checkout-logo">
+      <img src="images/logo.png" alt="UNDERLINE">
+    </a>
+
+    <div class="checkout-secure">
+      <i class="fa-solid fa-lock"></i>
+      <span>Pago seguro</span>
+    </div>
+  </header>
+
+  <main class="checkout-page">
+
+    <section class="checkout-form-area">
+
+      <div class="checkout-step">
+        <div class="step-title">
+          <span>01</span>
+          <h2>Contacto</h2>
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" placeholder="correo@ejemplo.com" required>
+        </div>
+
+        <label class="check-line">
+          <input type="checkbox" id="ofertas" checked>
+          <span>Enviarme novedades y ofertas de UNDERLINE</span>
+        </label>
+      </div>
+
+      <div class="checkout-step">
+        <div class="step-title">
+          <span>02</span>
+          <h2>Entrega</h2>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group full">
+            <label for="pais">País / Región</label>
+            <select id="pais" required>
+              <option value="Perú">Perú</option>
+              <option value="Argentina">Argentina</option>
+              <option value="Chile">Chile</option>
+              <option value="Colombia">Colombia</option>
+              <option value="México">México</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="nombres">Nombres</label>
+            <input type="text" id="nombres" placeholder="Tus nombres" required>
+          </div>
+
+          <div class="form-group">
+            <label for="apellidos">Apellidos</label>
+            <input type="text" id="apellidos" placeholder="Tus apellidos" required>
+          </div>
+
+          <div class="form-group">
+            <label for="dni">DNI</label>
+            <input type="text" id="dni" placeholder="00000000" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="+51 999 999 999" required>
+          </div>
+
+          <div class="form-group full">
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" placeholder="Av. / Calle / Jr." required>
+          </div>
+
+          <div class="form-group">
+            <label for="departamento">Departamento</label>
+            <input type="text" id="departamento" placeholder="La Libertad" required>
+          </div>
+
+          <div class="form-group">
+            <label for="provincia">Provincia</label>
+            <input type="text" id="provincia" placeholder="Trujillo" required>
+          </div>
+
+          <div class="form-group">
+            <label for="distrito">Distrito</label>
+            <input type="text" id="distrito" placeholder="Trujillo" required>
+          </div>
+
+          <div class="form-group">
+            <label for="postal">Código postal</label>
+            <input type="text" id="postal" placeholder="13001">
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-step">
+        <div class="step-title">
+          <span>03</span>
+          <h2>Método de envío</h2>
+        </div>
+
+        <div class="shipping-options">
+          <label class="option-card active">
+            <input type="radio" name="envio" value="12" checked>
+            <div>
+              <strong>Lima - Olva Courier</strong>
+              <p>Entrega segura a domicilio.</p>
+            </div>
+            <span>S/. 12.00</span>
+          </label>
+
+          <label class="option-card">
+            <input type="radio" name="envio" value="12">
+            <div>
+              <strong>Lima - Shalom Agencia</strong>
+              <p>Recojo en agencia.</p>
+            </div>
+            <span>S/. 12.00</span>
+          </label>
+
+          <label class="option-card">
+            <input type="radio" name="envio" value="15">
+            <div>
+              <strong>Provincia - Shalom</strong>
+              <p>Recojo producto en Shalom.</p>
+            </div>
+            <span>S/. 15.00</span>
+          </label>
+
+          <label class="option-card">
+            <input type="radio" name="envio" value="20">
+            <div>
+              <strong>Provincia - Domicilio</strong>
+              <p>Entrega a domicilio.</p>
+            </div>
+            <span>S/. 20.00</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="checkout-step">
+        <div class="step-title">
+          <span>04</span>
+          <h2>Pago</h2>
+        </div>
+
+        <div class="payment-box">
+          <label class="option-card active">
+            <input type="radio" name="pago" value="mercadopago" checked>
+            <div>
+              <strong>Mercado Pago</strong>
+              <p>Se te redirigirá a Mercado Pago para completar la compra.</p>
+            </div>
+            <i class="fa-solid fa-credit-card"></i>
+          </label>
+        </div>
+      </div>
+
+      <div class="checkout-step">
+        <div class="step-title">
+          <span>05</span>
+          <h2>Dirección de facturación</h2>
+        </div>
+
+        <label class="option-card active">
+          <input type="radio" name="facturacion" checked>
+          <div>
+            <strong>La misma dirección de envío</strong>
+            <p>Usaremos los datos ingresados arriba.</p>
+          </div>
+        </label>
+
+        <label class="option-card">
+          <input type="radio" name="facturacion">
+          <div>
+            <strong>Usar otra dirección</strong>
+            <p>Agregar una dirección distinta para facturación.</p>
+          </div>
+        </label>
+      </div>
+
+      <button class="pay-button" id="btnPagar">
+        Pagar ahora
+      </button>
+
+      <p class="secure-note">
+        <i class="fa-solid fa-shield-halved"></i>
+        Tus datos están protegidos. Esta página simula el proceso de pago de UNDERLINE.
+      </p>
+
+    </section>
+
+    <aside class="checkout-summary">
+      <h2>Resumen del pedido</h2>
+
+      <div id="checkoutItems" class="checkout-items"></div>
+
+      <div class="discount-box">
+        <input type="text" id="codigoDescuento" placeholder="Código de descuento">
+        <button id="btnDescuento">Aplicar</button>
+      </div>
+
+      <div class="summary-lines">
+        <div>
+          <span>Subtotal</span>
+          <strong id="subtotalText">S/. 0.00</strong>
+        </div>
+
+        <div>
+          <span>Envío</span>
+          <strong id="envioText">S/. 12.00</strong>
+        </div>
+
+        <div>
+          <span>Impuestos</span>
+          <strong id="impuestosText">S/. 0.00</strong>
+        </div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <strong id="totalText">S/. 0.00</strong>
+        </div>
+      </div>
+
+      <a href="carrito.html" class="back-cart">
+        <i class="fa-solid fa-arrow-left"></i>
+        Volver al carrito
+      </a>
+    </aside>
+
+  </main>
+
+  <div class="checkout-toast" id="checkoutToast">
+    Pedido registrado con éxito
+  </div>
+
+  <script>
+    const checkoutItems = document.getElementById("checkoutItems");
+    const subtotalText = document.getElementById("subtotalText");
+    const envioText = document.getElementById("envioText");
+    const totalText = document.getElementById("totalText");
+    const impuestosText = document.getElementById("impuestosText");
+    const btnPagar = document.getElementById("btnPagar");
+    const checkoutToast = document.getElementById("checkoutToast");
+
+    let carritoCheckout = [];
+
+    try {
+      carritoCheckout = JSON.parse(localStorage.getItem("checkout")) ||
+                         JSON.parse(localStorage.getItem("carrito")) ||
+                         [];
+    } catch (e) {
+      carritoCheckout = [];
+    }
+
+    if (!Array.isArray(carritoCheckout)) {
+      carritoCheckout = [];
+    }
+
+    const fallbackProducto = {
+      id: "producto-demo",
+      nombre: "Producto UNDERLINE",
+      precio: 99.00,
+      imagen: "images/polo_negro_urban.png",
+      talla: "M",
+      cantidad: 1
+    };
+
+    if (carritoCheckout.length === 0) {
+      carritoCheckout = [fallbackProducto];
+    }
+
+    function formatoSoles(valor) {
+      return "S/. " + Number(valor || 0).toFixed(2);
+    }
+
+    function obtenerSubtotal() {
+      return carritoCheckout.reduce((total, item) => {
+        const precio = Number(item.precio || item.price || 0);
+        const cantidad = Number(item.cantidad || item.quantity || 1);
+        return total + precio * cantidad;
+      }, 0);
+    }
+
+    function obtenerEnvio() {
+      const seleccionado = document.querySelector('input[name="envio"]:checked');
+      return seleccionado ? Number(seleccionado.value) : 12;
+    }
+
+    function renderItems() {
+      checkoutItems.innerHTML = carritoCheckout.map(item => {
+        const nombre = item.nombre || item.name || "Producto UNDERLINE";
+        const precio = Number(item.precio || item.price || 0);
+        const imagen = item.imagen || item.image || item.img || "images/polo_negro_urban.png";
+        const talla = item.talla || item.size || "ÚNICA";
+        const cantidad = Number(item.cantidad || item.quantity || 1);
+
+        return `
+          <article class="summary-product">
+            <div class="summary-product-img">
+              <img src="${imagen}" alt="${nombre}" onerror="this.onerror=null; this.src='images/polo_negro_urban.png';">
+              <span>${cantidad}</span>
+            </div>
+
+            <div class="summary-product-info">
+              <h3>${nombre}</h3>
+              <p>Talla: ${talla}</p>
+            </div>
+
+            <strong>${formatoSoles(precio * cantidad)}</strong>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function actualizarTotales() {
+      const subtotal = obtenerSubtotal();
+      const envio = obtenerEnvio();
+      const impuestos = subtotal * 0.18;
+      const total = subtotal + envio;
+
+      subtotalText.textContent = formatoSoles(subtotal);
+      envioText.textContent = envio === 0 ? "Gratis" : formatoSoles(envio);
+      impuestosText.textContent = formatoSoles(impuestos);
+      totalText.textContent = formatoSoles(total);
+    }
+
+    function mostrarToast(mensaje) {
+      checkoutToast.textContent = mensaje;
+      checkoutToast.classList.add("show");
+
+      setTimeout(() => {
+        checkoutToast.classList.remove("show");
+      }, 1700);
+    }
+
+    function validarFormulario() {
+      const requeridos = document.querySelectorAll("input[required], select[required]");
+
+      for (const campo of requeridos) {
+        if (!campo.value.trim()) {
+          campo.focus();
+          mostrarToast("Completa los campos requeridos");
+          return false;
+        }
+      }
+
+      return true;
+    }
+
+    document.querySelectorAll('input[name="envio"]').forEach(radio => {
+      radio.addEventListener("change", () => {
+        document.querySelectorAll(".shipping-options .option-card").forEach(card => {
+          card.classList.remove("active");
+        });
+
+        radio.closest(".option-card").classList.add("active");
+        actualizarTotales();
+      });
+    });
+
+    document.getElementById("btnDescuento").addEventListener("click", () => {
+      mostrarToast("Código aplicado en simulación");
+    });
+
+    btnPagar.addEventListener("click", () => {
+      if (!validarFormulario()) return;
+
+      mostrarToast("Pedido registrado con éxito");
+
+      setTimeout(() => {
+        localStorage.removeItem("checkout");
+        window.location.href = "pedido-confirmado.html";
+      }, 700);
+    });
+
+    renderItems();
+    actualizarTotales();
+  </script>
+
+  <script src="js/underline-pro.js?v=sin-filtros-final"></script>
+</body>
+</html>

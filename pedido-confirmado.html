@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedido registrado — UNDERLINE</title>
+  <link rel="stylesheet" href="css/underline-pro.css?v=sin-seguimiento-final">
+  <style>
+    body{
+      margin:0;
+      font-family:Inter,Arial,sans-serif;
+      background:#f5f5f3;
+      color:#111;
+    }
+    .confirm{
+      width:min(860px,calc(100% - 28px));
+      margin:70px auto;
+      background:#fff;
+      padding:clamp(32px,6vw,72px);
+      text-align:center;
+      border:1px solid #eee;
+    }
+    .check{
+      width:78px;
+      height:78px;
+      border-radius:50%;
+      background:#000;
+      color:#fff;
+      display:grid;
+      place-items:center;
+      margin:0 auto 18px;
+      font-size:34px;
+      font-weight:800;
+    }
+    .eyebrow{
+      letter-spacing:6px;
+      font-size:13px;
+      margin:0 0 22px;
+      color:#222;
+    }
+    h1{
+      font-size:clamp(40px,7vw,76px);
+      line-height:.95;
+      margin:0 0 22px;
+      letter-spacing:-2px;
+    }
+    .order-code{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      border:1px solid #111;
+      padding:12px 18px;
+      margin:10px 0 18px;
+      font-weight:800;
+      letter-spacing:1px;
+      background:#fafafa;
+    }
+    .message{
+      max-width:560px;
+      margin:0 auto;
+      line-height:1.7;
+      color:#333;
+      font-size:16px;
+    }
+    .buttons{
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:34px;
+    }
+    .buttons a{
+      padding:16px 26px;
+      border:1px solid #000;
+      text-decoration:none;
+      color:#000;
+      font-weight:900;
+      letter-spacing:1.5px;
+      font-size:13px;
+    }
+    .buttons a:first-child{
+      background:#000;
+      color:#fff;
+    }
+    @media(max-width:640px){
+      .confirm{margin:28px auto;padding:34px 20px;}
+      h1{letter-spacing:-1px;}
+      .buttons a{width:100%;box-sizing:border-box;}
+    }
+  </style>
+</head>
+<body>
+  <main class="confirm">
+    <div class="check">✓</div>
+    <p class="eyebrow">COMPRA REGISTRADA</p>
+    <h1>GRACIAS POR TU COMPRA</h1>
+    <p class="order-code" id="orderCode"></p>
+    <p class="message">Tu pedido fue registrado correctamente. Guarda el código de compra para cualquier consulta sobre tu orden.</p>
+    <div class="buttons">
+      <a href="index.html">VOLVER A LA TIENDA</a>
+      <a href="carrito.html">IR AL CARRITO</a>
+    </div>
+  </main>
+  <script>
+    const code = 'UND-' + new Date().getFullYear() + '-' + String(Date.now()).slice(-6);
+    document.getElementById('orderCode').textContent = 'Código: ' + code;
+    localStorage.setItem('underline_ultimo_pedido', code);
+  </script>
+</body>
+</html>

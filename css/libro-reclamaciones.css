@@ -1,0 +1,812 @@
+/* =========================================================
+   UNDERLINE — CSS externo para libro-reclamaciones.html
+   ---------------------------------------------------------
+   Archivo generado para limpiar el HTML.
+   Aquí se movieron los estilos que antes estaban dentro de
+   etiquetas <style> y atributos style="...".
+   ========================================================= */
+
+
+/* ================= BLOQUE CSS 1: movido desde <style> de libro-reclamaciones.html ================= */
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: #fff;
+    color: #111;
+  }
+
+  .page-spacer {
+    height: 92px;
+  }
+
+  .simple-page {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 90px 0 80px;
+  }
+
+  .page-kicker {
+    text-align: center;
+    letter-spacing: 9px;
+    font-size: 13px;
+    color: #777;
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+
+  .page-title {
+    text-align: center;
+    font-size: clamp(44px, 7vw, 88px);
+    line-height: .95;
+    margin: 0;
+    font-weight: 900;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+  }
+
+  .page-subtitle {
+    max-width: 760px;
+    margin: 28px auto 0;
+    text-align: center;
+    line-height: 1.8;
+    color: #555;
+    font-size: 16px;
+  }
+
+  .underline-grid {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 38px;
+    align-items: stretch;
+  }
+
+  .about-visual {
+    min-height: 560px;
+    background: #111 url('../images/LogoHero.png') center / cover no-repeat;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.55));
+  }
+
+  .about-card {
+    border: 1px solid #ddd;
+    padding: 46px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .about-card h2 {
+    font-size: 34px;
+    margin: 0 0 22px;
+    letter-spacing: -1px;
+  }
+
+  .about-card p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+    margin: 0 0 22px;
+  }
+
+  .values {
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .value-box {
+    border: 1px solid #ddd;
+    padding: 28px;
+    min-height: 155px;
+  }
+
+  .value-box span {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #777;
+    font-weight: 800;
+  }
+
+  .value-box h3 {
+    margin: 16px 0 0;
+    font-size: 22px;
+  }
+
+  /* Libro */
+  .claim-wrap {
+    width: min(980px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 70px 0 80px;
+  }
+
+  .claim-title {
+    text-align: center;
+    font-size: clamp(42px, 6vw, 78px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  .claim-subtitle {
+    text-align: center;
+    letter-spacing: 10px;
+    color: #6f7a8c;
+    margin: 12px 0 70px;
+    font-size: 13px;
+  }
+
+  .claim-form {
+    border: 1px solid #d9dee5;
+    background: #fafafa;
+    padding: 32px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+  }
+
+  .claim-section {
+    margin-bottom: 32px;
+  }
+
+  .claim-section h2 {
+    font-size: 18px;
+    margin: 0 0 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #d9dee5;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 20px;
+  }
+
+  .full {
+    grid-column: 1 / -1;
+  }
+
+  .claim-form input,
+  .claim-form select,
+  .claim-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #cbd3dc;
+    background: #fff;
+    padding: 15px 16px;
+    font-size: 16px;
+    font-family: 'Inter', Arial, sans-serif;
+    outline: none;
+    transition: border-color .25s ease, box-shadow .25s ease;
+  }
+
+  .claim-form textarea {
+    min-height: 120px;
+    resize: vertical;
+  }
+
+  .claim-form input:focus,
+  .claim-form select:focus,
+  .claim-form textarea:focus {
+    border-color: #111;
+    box-shadow: 0 0 0 3px rgba(0,0,0,.06);
+  }
+
+  .claim-submit {
+    width: 100%;
+    border: none;
+    background: #202327;
+    color: #fff;
+    padding: 20px;
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background .25s ease, transform .25s ease;
+  }
+
+  .claim-submit:hover {
+    background: #000;
+    transform: translateY(-2px);
+  }
+
+  .claim-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  @media (max-width: 900px) {
+    .underline-grid,
+    .values,
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .simple-page {
+      padding-top: 60px;
+    }
+
+    .claim-form {
+      padding: 22px;
+    }
+  }
+
+
+/* ================= BLOQUE CSS 2: movido desde <style> de libro-reclamaciones.html ================= */
+/* ================= FIX REAL VER TODO / COLECCIONES SOLO HOVER ================= */
+
+/* Header visible y sin cortar submenús */
+header,
+header nav,
+.nav-left,
+.menu-dropdown {
+  overflow: visible !important;
+}
+
+header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 90px !important;
+  background: #000 !important;
+  color: #fff !important;
+  z-index: 999999 !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+header a,
+header i,
+header .currency,
+.nav-left > a,
+.menu-dropdown > a {
+  color: #fff !important;
+}
+
+.logo-img,
+header .logo-img,
+.currency img,
+.currency #flagActual {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Dropdown real por hover */
+.nav-left .menu-dropdown {
+  position: relative !important;
+}
+
+.nav-left .menu-dropdown > a {
+  cursor: default !important;
+}
+
+/* Cerrado */
+.nav-left .menu-dropdown > .submenu-underline {
+  position: absolute !important;
+  top: calc(100% + 12px) !important;
+  left: 0 !important;
+  width: 300px !important;
+  min-width: 300px !important;
+  background: rgba(0,0,0,.94) !important;
+  padding: 18px 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transform: translateY(10px) !important;
+  pointer-events: none !important;
+  z-index: 99999999 !important;
+  box-shadow: 0 28px 55px rgba(0,0,0,.45) !important;
+  transition: opacity .22s ease, transform .22s ease, visibility .22s ease !important;
+}
+
+/* Puente invisible para que no se cierre al bajar el mouse */
+.nav-left .menu-dropdown > .submenu-underline::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: -18px !important;
+  width: 100% !important;
+  height: 18px !important;
+}
+
+/* Abierto SOLO con hover */
+.nav-left .menu-dropdown:hover > .submenu-underline,
+.nav-left .menu-dropdown.hover-open > .submenu-underline,
+.nav-left .menu-dropdown:focus-within > .submenu-underline {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+.nav-left .submenu-underline a {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 15px 28px !important;
+  color: #fff !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 2.5px !important;
+  white-space: nowrap !important;
+}
+
+.nav-left .submenu-underline a:hover {
+  color: #b89b72 !important;
+  background: #111 !important;
+  padding-left: 36px !important;
+}
+
+.nav-left .menu-dropdown:hover > a i,
+.nav-left .menu-dropdown.hover-open > a i {
+  transform: rotate(180deg) !important;
+}
+
+/* Buscador cerrado por defecto */
+#buscadorPanel {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: min(520px, 100vw) !important;
+  max-width: 520px !important;
+  height: 100vh !important;
+  background: #fff !important;
+  z-index: 10000000 !important;
+  padding: 35px 25px !important;
+  box-sizing: border-box !important;
+  box-shadow: -4px 0 20px rgba(0,0,0,.2) !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  transform: translateX(105%) !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: transform .35s ease, opacity .35s ease, visibility .35s ease !important;
+}
+
+#buscadorPanel.abierto {
+  transform: translateX(0) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+#overlayBuscador {
+  position: fixed !important;
+  inset: 0 !important;
+  background: rgba(0,0,0,.35) !important;
+  z-index: 9999999 !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: opacity .35s ease, visibility .35s ease !important;
+}
+
+#overlayBuscador.abierto {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+body.buscador-abierto {
+  overflow: hidden !important;
+}
+
+/* Resultados del buscador pequeños */
+.busqueda-item-global {
+  display: grid !important;
+  grid-template-columns: 64px 1fr auto !important;
+  align-items: center !important;
+  gap: 14px !important;
+  padding: 13px 0 !important;
+  border-bottom: 1px solid #eee !important;
+  color: #222 !important;
+  text-decoration: none !important;
+}
+
+.busqueda-item-global img {
+  width: 58px !important;
+  height: 70px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+  object-fit: contain !important;
+  background: #f1f1f1 !important;
+  border: 1px solid #ddd !important;
+}
+
+.busqueda-item-global strong {
+  font-size: 12px !important;
+  letter-spacing: 1px !important;
+  line-height: 1.35 !important;
+}
+
+.busqueda-item-global span {
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+
+.categoria-link-global {
+  display: inline-block !important;
+  margin: 6px 8px 8px 0 !important;
+  padding: 9px 12px !important;
+  background: #111 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: 12px !important;
+  letter-spacing: 1px !important;
+}
+
+.page-spacer {
+  height: 110px !important;
+}
+
+
+/* ================= BLOQUE CSS 3: movido desde <style> de libro-reclamaciones.html ================= */
+/* ================= FIX MONEDA + LOGO CLICK INDEX ================= */
+
+/* Menú de moneda limpio */
+.currency-box {
+  position: relative !important;
+  overflow: visible !important;
+}
+
+.currency-menu,
+#menuMoneda {
+  position: absolute !important;
+  top: calc(100% + 16px) !important;
+  right: 0 !important;
+  width: 255px !important;
+  max-height: 420px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  background: #fff !important;
+  border-radius: 18px !important;
+  padding: 14px 0 !important;
+  box-shadow: 0 24px 55px rgba(0,0,0,.22) !important;
+  z-index: 100000000 !important;
+  display: none !important;
+}
+
+/* Abierto al hacer click */
+.currency-menu.active,
+#menuMoneda.active {
+  display: block !important;
+}
+
+/* Opciones visibles: bandera + texto */
+.currency-menu a,
+#menuMoneda a {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 12px 22px !important;
+  color: #111 !important;
+  text-decoration: none !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: .4px !important;
+  line-height: 1.2 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.currency-menu a:hover,
+#menuMoneda a:hover {
+  background: #f2f2f2 !important;
+  color: #111 !important;
+}
+
+/* Banderas correctas */
+.currency-menu img,
+#menuMoneda img {
+  width: 26px !important;
+  height: 18px !important;
+  min-width: 26px !important;
+  object-fit: cover !important;
+  border-radius: 2px !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Botón de moneda del header */
+.currency,
+#btnMoneda {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  color: #fff !important;
+}
+
+.currency #flagActual,
+#btnMoneda #flagActual {
+  width: 26px !important;
+  height: 18px !important;
+  object-fit: cover !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Logo clickeable */
+.logo-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+}
+
+.logo-link .logo-img {
+  display: block !important;
+}
+
+
+/* ================= BLOQUE CSS 4: movido desde <style> de libro-reclamaciones.html ================= */
+/* ================= FOOTER REDES LINKS ================= */
+footer a[href*="facebook.com"],
+footer a[href*="instagram.com"],
+footer a[href*="youtube.com"],
+footer a[href*="tiktok.com"] {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+footer a[href*="facebook.com"]:hover,
+footer a[href*="instagram.com"]:hover,
+footer a[href*="youtube.com"]:hover,
+footer a[href*="tiktok.com"]:hover {
+  color: #b89b72 !important;
+}
+
+
+/* ================= BLOQUE CSS 5: movido desde <style> de libro-reclamaciones.html ================= */
+/* ================= FIX LINKS POPUP SIN CAMBIAR TAMAÑO ================= */
+.popup-social a,
+.newsletter-social a,
+.modal-social a,
+.popup-redes a,
+.social-icons a,
+.social-links a,
+[class*="popup"] a[href*="facebook.com"],
+[class*="popup"] a[href*="instagram.com"],
+[class*="popup"] a[href*="youtube.com"],
+[class*="popup"] a[href*="tiktok.com"] {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+}
+
+.popup-social i,
+.newsletter-social i,
+.modal-social i,
+.popup-redes i,
+.social-icons i,
+.social-links i {
+  pointer-events: none !important;
+}
+
+
+/* ================= BLOQUE CSS 6: movido desde <style> de libro-reclamaciones.html ================= */
+/* ================= FIX WHATSAPP NO TAPA FOOTER / REDES ================= */
+/* Se aplica a páginas internas. Index no fue modificado. */
+.whatsapp-widget {
+  right: 24px !important;
+  bottom: 125px !important;
+  z-index: 9998 !important;
+}
+
+.whatsapp-bubble {
+  right: 82px !important;
+  bottom: 8px !important;
+}
+
+.whatsapp-panel {
+  bottom: 84px !important;
+}
+
+/* Deja espacio visual en footer para que los iconos de redes no queden debajo del flotante */
+.footer-underline,
+.footer-underline-bottom,
+footer {
+  padding-bottom: 105px !important;
+}
+
+@media (max-width: 700px) {
+  .whatsapp-widget {
+    right: 18px !important;
+    bottom: 118px !important;
+  }
+
+  .whatsapp-bubble {
+    display: none !important;
+  }
+
+  .footer-underline,
+  .footer-underline-bottom,
+  footer {
+    padding-bottom: 125px !important;
+  }
+}
+
+
+/* Inline CSS movido desde <i> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-001 {
+  cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <a> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-002 {
+  color:white; text-decoration:none;
+}
+
+
+/* Inline CSS movido desde <a> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-003 {
+  position:relative; color:white; text-decoration:none;
+}
+
+
+/* Inline CSS movido desde <span> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-004 {
+  position:absolute; top:-8px; right:-10px; background:#b89b72; color:#fff; font-size:11px; padding:3px 6px; border-radius:50%;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-005 {
+  position:fixed; top:0; right:0; width:520px; height:100vh; background:#fff; z-index:99999; padding:35px 25px; box-shadow:-4px 0 20px rgba(0,0,0,.2); transition:.4s ease; overflow-y:auto; font-family:'Inter', sans-serif;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-006 {
+  display:flex; align-items:center; background:#eee; border-radius:35px; padding:14px 18px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <input> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-007 {
+  flex:1; border:none; background:transparent; outline:none; font-size:18px; text-transform:uppercase;
+}
+
+
+/* Inline CSS movido desde <button> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-008 {
+  border:none; background:transparent; font-size:24px; cursor:pointer;
+}
+
+
+/* Inline CSS movido desde <i> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-009 {
+  font-size:20px; margin-left:15px;
+}
+
+
+/* Inline CSS movido desde <h4> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-010 {
+  font-size:13px; margin-bottom:12px;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-011 {
+  border-top:1px solid #ddd; padding-top:15px; margin-bottom:35px;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-012 {
+  border-top:1px solid #ddd;
+}
+
+
+/* Inline CSS movido desde <footer> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-013 {
+  width:100vw; min-height:60vh; box-sizing:border-box; display:flex; flex-direction:column; justify-content:space-between; margin-left:calc(50% - 50vw); margin-top:auto; background:#fff; color:#000; padding:80px 80px 35px; font-family:'Inter', sans-serif;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-014 {
+  display:flex; justify-content:space-between; gap:120px;
+}
+
+
+/* Inline CSS movido desde <h3> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-015 {
+  letter-spacing:6px; margin-bottom:30px;
+}
+
+
+/* Inline CSS movido desde <a> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-016 {
+  display:block; color:#555; text-decoration:none; margin-bottom:18px;
+}
+
+
+/* Inline CSS movido desde <a> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-017 {
+  display:inline-block; margin-top:15px; border:1px solid #000; padding:12px 18px; color:#000; text-decoration:none; font-size:14px;
+}
+
+
+/* Inline CSS movido desde <i> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-018 {
+  margin-right:10px;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-019 {
+  max-width:650px;
+}
+
+
+/* Inline CSS movido desde <h3> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-020 {
+  margin-bottom:25px;
+}
+
+
+/* Inline CSS movido desde <p> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-021 {
+  color:#444; line-height:1.7; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <p> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-022 {
+  color:#000; margin-top:25px; font-size:15px;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-023 {
+  margin-top:25px;
+}
+
+
+/* Inline CSS movido desde <i> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-024 {
+  font-size:34px; margin-right:15px; color:#000;
+}
+
+
+/* Inline CSS movido desde <i> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-025 {
+  font-size:34px; color:#000;
+}
+
+
+/* Inline CSS movido desde <div> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-026 {
+  margin-top:70px; padding-top:30px; border-top:1px solid #ddd; display:flex; justify-content:space-between; align-items:center;
+}
+
+
+/* Inline CSS movido desde <p> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-027 {
+  color:#777; font-size:13px;
+}
+
+
+/* Inline CSS movido desde <a> en libro-reclamaciones.html. */
+.u-libro-reclamaciones-style-028 {
+  color:#000; margin-left:22px; font-size:22px;
+}
+
